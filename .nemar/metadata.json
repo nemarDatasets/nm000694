@@ -1,11 +1,43 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of cortical plasticity after iTBS across age and hemisphere (Miller et al. 2025)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 53 participants across young, middle-aged and older age groups, examining haemodynamic responses to cognitive tasks before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. Tasks cover attention cueing, inhibition, Corsi working memory and sequence learning. The data are provided as BIDS-NIRS (SNIRF) with 98 recordings at 762 and 847 nm, and support investigation of age and hemispheric differences in cortical plasticity.",
+  "methods_description": "Continuous-wave fNIRS (wavelengths 762 and 847 nm) was recorded before and after iTBS applied to the left or right DLPFC during cognitive tasks. Raw SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling, and events were extracted from the stimulus groups.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Burke, Melanie Rose": {
       "orcid": "0000-0002-2561-053X"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "intermittent theta burst stimulation"
+    },
+    {
+      "term": "Neuronal Plasticity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
+    },
+    {
+      "term": "aging"
+    },
+    {
+      "term": "dorsolateral prefrontal cortex"
+    },
+    {
+      "term": "hemispheric differences"
+    },
+    {
+      "term": "Cognition",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/pxeav",
@@ -28,52 +60,27 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "1.06 GB (99 files)"
+    "2.09 GB (103 files)"
   ],
   "formats": [
+    ".docx",
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".xlsx",
+    ".zip"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings examining how intermittent theta burst stimulation (iTBS) of the dorsolateral prefrontal cortex affects haemodynamic responses during cognitive tasks. Participants from young, middle-aged and older groups were recorded over the left and right hemispheres before and after stimulation, allowing age and hemispheric differences in cortical plasticity to be compared. Tasks covered attention cueing, inhibition, Corsi working memory and sequence learning. This is a BIDS-NIRS (SNIRF) conversion of the public OSF release.",
-  "methods_description": "Continuous-wave fNIRS (wavelengths 762 and 847 nm) was recorded in 53 subjects across 98 recordings, in young (19-25), middle (45-60) and older (60+) age groups. iTBS and recording targeted the left or right DLPFC in separate sessions. Cognitive tasks were performed before and after iTBS. Raw intensity data were converted to SNIRF/BIDS without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "intermittent theta burst stimulation"
-    },
-    {
-      "term": "Neuronal Plasticity",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
-    },
-    {
-      "term": "Aging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "working memory"
-    },
-    {
-      "term": "hemispheric differences"
-    }
-  ],
-  "source_hash": "85f3a5e71ac06aa9236f80bc8783859b1f138c6eb9fc7931b891189e4480c5a2"
+  "source_hash": "96c7c7f80202f69ba5d601387606437e5b48b99d360793d9f0cf1c750d003dd9"
 }
