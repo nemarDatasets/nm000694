@@ -1,0 +1,12 @@
+name	type	x	y	z	template_x	template_y	template_z
+S1	source	-9.898	2.47485	n/a	n/a	n/a	n/a
+S2	source	-4.949	2.47485	n/a	n/a	n/a	n/a
+S3	source	0.0	2.47485	n/a	n/a	n/a	n/a
+S4	source	4.949	2.47485	n/a	n/a	n/a	n/a
+S5	source	-9.898	-2.47485	n/a	n/a	n/a	n/a
+S6	source	-4.949	-2.47485	n/a	n/a	n/a	n/a
+S7	source	0.0	-2.47485	n/a	n/a	n/a	n/a
+S8	source	4.949	-2.47485	n/a	n/a	n/a	n/a
+D1	detector	-7.4235	0.0	n/a	n/a	n/a	n/a
+D2	detector	-2.47485	0.0	n/a	n/a	n/a	n/a
+D3	detector	2.47485	0.0	n/a	n/a	n/a	n/a

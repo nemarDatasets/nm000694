@@ -1,0 +1,60 @@
+# Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Establishing how intermittent theta burst stimulation (iTBS) affects heamodynamic responses to cognitive tasks in the brain and interacts with
+
+## Source
+
+- Repository: osf (osf:pxeav)
+- Dataset DOI: https://doi.org/10.17605/osf.io/pxeav
+- URL: https://osf.io/pxeav
+- Creators (repository metadata): Burke, Melanie Rose
+- Publication year: 2026
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1016/j.neuroscience.2025.10.006 (Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS) [dataset config (reviewed)]
+
+## Contents of this copy
+
+- Recordings converted: 98 of 98 selected (snirf files in the release); subjects: 53; total duration: 93.663 h.
+- fNIRS recording files found by the census, by format: {'snirf': 98, 'nirs': 97, 'listing_copies': 15}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 249, 'nirs': 111, 'inp': 44, 'orig': 15, 'sd': 6, 'cfg': 6, 'xlsx': 5, 'log': 2, 'png': 2, 'bat': 2, 'vox': 2, 'fw_all_start': 1, 'fw_all_stop': 1, 'pdf': 1, 'docx': 1}. They stay available from the source repository.
+- The source spreadsheet iTBS_fNIRS_2025.xlsx (group-level GLM results and MNI coordinates of the source-detector positions) and the Homer .nirs files (one per recording that also has a SNIRF file) are not converted.
+- Tasks (BIDS task labels): itbscognitive.
+- Wavelengths (census, nm): 762; 847.
+- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 2352}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 53 converted subjects. Columns group come from the source participants.tsv or the recording file headers (53 subjects).
+- group is the age group from the source folders (YOUNG 19-25, MIDDLE 45-60, OLDER 60+ years per the source README).
+- Sessions Left and Right are the hemisphere (left or right DLPFC iTBS and recording) from the source folders.
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 98 of 98 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
+- Census position class: (b) 3D positions, subject/unstated frame.
+
+## Events
+
+- 1820 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- 873 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
+- Stimulus names are single letters (A-L) as stored in the source files; per the source README the recordings cover attention cueing, inhibition, Corsi working memory and sequence learning before and after iTBS; the letter-to-task mapping is not stated in the release.
+- Condition labels found by the census: J; I; E; F; A; B; H; C; G; D; A1; G1.
+
+## Known gaps
+
+- probe.snirf files in the release are probe definitions without signal data and are not converted.
+- the SNIRF probe lists 6 source labels for 8 source positions (as in the source files).
+

@@ -1,0 +1,9 @@
+{
+  "TaskName": "itbscognitive",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 24,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 3,
+  "RecordingDuration": 3426.2,
+  "RecordingType": "continuous"
+}
