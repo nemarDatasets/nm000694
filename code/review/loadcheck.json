@@ -1,0 +1,2697 @@
+{
+ "id": "osf_pxeav",
+ "n_files": 98,
+ "checked": 98,
+ "files": [
+  {
+   "file": "sub-06/ses-Left/nirs/sub-06_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 36436,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.003131482579102063
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/ses-Right/nirs/sub-06_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 33782,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0056918048318160466
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/ses-Left/nirs/sub-07_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 9.999999999999998,
+   "n_times": 30979,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.004071458383489728
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/ses-Right/nirs/sub-07_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34347,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.008570378452303686
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/ses-Left/nirs/sub-14_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31950,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.027574014523463586
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/ses-Right/nirs/sub-14_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 39408,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.025249338229642895
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/ses-Left/nirs/sub-15_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 35694,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.013911533887238602
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/ses-Right/nirs/sub-15_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 32752,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.010165412769614584
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/ses-Left/nirs/sub-17_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 37874,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.023550492838960095
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/ses-Right/nirs/sub-17_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 37104,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.018535316234148107
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/ses-Left/nirs/sub-20_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 9.999999999999998,
+   "n_times": 38274,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.014680809390378155
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/ses-Right/nirs/sub-20_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34974,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009408058300365887
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/ses-Left/nirs/sub-21_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 36232,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.013875543395044687
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/ses-Right/nirs/sub-21_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 35610,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.017218685749860067
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/ses-Left/nirs/sub-23_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31616,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00198838281039675
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/ses-Right/nirs/sub-23_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 27948,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0025740976492650385
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/ses-Left/nirs/sub-26_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 32700,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02520577179639106
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/ses-Right/nirs/sub-26_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 33956,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022961486481123606
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/ses-Left/nirs/sub-30_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34040,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02228435149270303
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/ses-Right/nirs/sub-30_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 35418,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.025017850905332387
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-31/ses-Left/nirs/sub-31_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 37768,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02533669713100023
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-31/ses-Right/nirs/sub-31_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34262,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02516228053477695
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-32/ses-Left/nirs/sub-32_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 33656,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009682778562612494
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-32/ses-Right/nirs/sub-32_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 36591,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01030386120441615
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-33/ses-Left/nirs/sub-33_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34894,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02051162178825565
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-33/ses-Right/nirs/sub-33_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 37958,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.025249338229642895
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-34/ses-Left/nirs/sub-34_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 38124,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.007529220222062766
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-34/ses-Right/nirs/sub-34_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 35112,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005463865498818539
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-35/ses-Left/nirs/sub-35_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31375,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0276694164541151
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-35/ses-Right/nirs/sub-35_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 35418,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.024294054420204207
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-36/ses-Left/nirs/sub-36_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 36465,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009868473971838976
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-36/ses-Right/nirs/sub-36_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34952,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.011168632477805605
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-37/ses-Left/nirs/sub-37_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31568,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0019611011754760463
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-37/ses-Right/nirs/sub-37_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34744,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0015735299661482963
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-38/ses-Left/nirs/sub-38_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 32733,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.010672102800646678
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-38/ses-Right/nirs/sub-38_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 33068,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022633410486812153
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-39/ses-Left/nirs/sub-39_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 30586,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01628358404347522
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-39/ses-Right/nirs/sub-39_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 36828,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.018207486641814215
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-40/ses-Left/nirs/sub-40_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 32104,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005847900841444806
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-40/ses-Right/nirs/sub-40_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 35356,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0017916369063542663
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-41/ses-Left/nirs/sub-41_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 32723,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02101357769046747
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-41/ses-Right/nirs/sub-41_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34192,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021589868642534316
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-43/ses-Left/nirs/sub-43_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 32404,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020067810900181886
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-43/ses-Right/nirs/sub-43_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 32660,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.013559697466625225
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-46/ses-Left/nirs/sub-46_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 35544,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01157110988787218
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-46/ses-Right/nirs/sub-46_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: OLDER"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 37577,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0018333694909838918
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-47/ses-Left/nirs/sub-47_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31292,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009218219307997336
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-47/ses-Right/nirs/sub-47_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 35014,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009364832198943199
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-48/ses-Left/nirs/sub-48_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 32034,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.025249338229642895
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-48/ses-Right/nirs/sub-48_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 33014,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.028395531362429664
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-49/ses-Left/nirs/sub-49_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31781,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.025249338229642895
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-49/ses-Right/nirs/sub-49_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 35787,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02516228053477695
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-50/ses-Left/nirs/sub-50_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 28216,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0011604466039450707
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-50/ses-Right/nirs/sub-50_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 30808,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0005714786366718667
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-51/ses-Left/nirs/sub-51_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31534,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0017095232747528018
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-51/ses-Right/nirs/sub-51_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31622,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00259866322172589
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-52/ses-Left/nirs/sub-52_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 27584,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02516228053477695
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-52/ses-Right/nirs/sub-52_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 29638,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02533669713100023
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-53/ses-Left/nirs/sub-53_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 32058,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022226701547734394
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-53/ses-Right/nirs/sub-53_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: MIDDLE"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34042,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.024140707835446088
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-54/ses-Left/nirs/sub-54_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 35785,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00020558905959841418
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-54/ses-Right/nirs/sub-54_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 38766,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0005112402257986851
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-55/ses-Left/nirs/sub-55_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 36062,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020653801558105287
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-55/ses-Right/nirs/sub-55_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 41042,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.024140707835446088
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-56/ses-Left/nirs/sub-56_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34052,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 26,
+   "annotations": 26,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.004041103745134903
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-56/ses-Right/nirs/sub-56_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 37610,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0022111846863939215
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-57/ses-Left/nirs/sub-57_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 36488,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.011204049476792216
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-57/ses-Right/nirs/sub-57_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34710,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0083970167208181
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-58/ses-Left/nirs/sub-58_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 39426,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 22,
+   "annotations": 22,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00021527817347243727
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-59/ses-Left/nirs/sub-59_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 35564,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02101357769046747
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-59/ses-Right/nirs/sub-59_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 32196,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 22,
+   "annotations": 22,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.016860677360977766
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-60/ses-Left/nirs/sub-60_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31832,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 9.954054173515265e-05
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-61/ses-Left/nirs/sub-61_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.000000000000002,
+   "n_times": 47410,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0001534616982799294
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-61/ses-Right/nirs/sub-61_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 33971,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 7.132634994479175e-05
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-62/ses-Left/nirs/sub-62_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 37330,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00026144188245177274
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-62/ses-Right/nirs/sub-62_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 38125,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00048361526430204326
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-63/ses-Left/nirs/sub-63_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 33700,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0011259004688949387
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-63/ses-Right/nirs/sub-63_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31928,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00012119926887749215
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-64/ses-Left/nirs/sub-64_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31588,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0012359474334445104
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-64/ses-Right/nirs/sub-64_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 28512,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0029275208713694404
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-65/ses-Left/nirs/sub-65_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 29588,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 19,
+   "annotations": 19,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005978951327364234
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-65/ses-Right/nirs/sub-65_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 28948,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0029149091130315236
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-66/ses-Left/nirs/sub-66_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 28416,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0043513600283643285
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-66/ses-Right/nirs/sub-66_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 30280,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.003708957004711109
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-67/ses-Left/nirs/sub-67_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.000000000000002,
+   "n_times": 30158,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0024168516857532426
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-67/ses-Right/nirs/sub-67_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 33258,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0020206914319922564
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-68/ses-Left/nirs/sub-68_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34486,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00025285702154556535
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-69/ses-Left/nirs/sub-69_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 29172,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0007267332285825556
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-69/ses-Right/nirs/sub-69_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 34498,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 24,
+   "annotations": 24,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 4.8083934844972857e-05
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-70/ses-Left/nirs/sub-70_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 36226,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00021410418774131098
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-71/ses-Left/nirs/sub-71_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 44936,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02516228053477695
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-72/ses-Left/nirs/sub-72_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 41226,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 2.691534803926909e-05
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-73/ses-Left/nirs/sub-73_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 36813,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 1.6529130176384e-05
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-74/ses-Left/nirs/sub-74_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 31404,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.000797765336383324
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-74/ses-Right/nirs/sub-74_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 32874,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.004996283072851996
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-75/ses-Left/nirs/sub-75_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 39887,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0008377856804698211
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-75/ses-Right/nirs/sub-75_ses-Right_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 45972,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 21,
+   "annotations": 21,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.001620876777077412
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-76/ses-Left/nirs/sub-76_ses-Left_task-itbscognitive_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\ngroup: YOUNG"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.0,
+   "n_times": 33460,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 18,
+   "annotations": 18,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00013450867289425982
+   },
+   "wavelengths": [
+    761.0,
+    847.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 2352
+ },
+ "sfreqs": [
+  9.999999999999998,
+  10.0,
+  10.000000000000002
+ ],
+ "annotations_total": 1820,
+ "verdict": "LOAD_OK",
+ "seconds": 42.1
+}

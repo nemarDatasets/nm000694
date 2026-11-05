@@ -1,0 +1,21 @@
+{
+ "exclude_regex": "(?i)/probe\\.snirf$",
+ "entities_from_full_path": true,
+ "subject_regex": "/(\\d+)[A-Za-z][^/]*\\.snirf$",
+ "session_regex": "/(Left|Right) Hemisphere/",
+ "group_regex": "/(YOUNG|MIDDLE|OLDER)/",
+ "subjects_expected": 53,
+ "subjects_evidence": "53 distinct subject numbers at the start of the recording file names (each with one consistent group); folder codes are not unique across age groups",
+ "task": "itbscognitive",
+ "paper_doi": "10.1016/j.neuroscience.2025.10.006",
+ "events_note": "Stimulus names are single letters (A-L) as stored in the source files; per the source README the recordings cover attention cueing, inhibition, Corsi working memory and sequence learning before and after iTBS; the letter-to-task mapping is not stated in the release.",
+ "participants_note": [
+  "group is the age group from the source folders (YOUNG 19-25, MIDDLE 45-60, OLDER 60+ years per the source README).",
+  "Sessions Left and Right are the hemisphere (left or right DLPFC iTBS and recording) from the source folders."
+ ],
+ "not_converted_note": "The source spreadsheet iTBS_fNIRS_2025.xlsx (group-level GLM results and MNI coordinates of the source-detector positions) and the Homer .nirs files (one per recording that also has a SNIRF file) are not converted.",
+ "known_gaps": [
+  "probe.snirf files in the release are probe definitions without signal data and are not converted",
+  "the SNIRF probe lists 6 source labels for 8 source positions (as in the source files)"
+ ]
+}

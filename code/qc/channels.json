@@ -1,0 +1,132 @@
+{
+ "id": "osf_pxeav",
+ "qc_version": "qc-1",
+ "n_recordings": 98,
+ "n_read": 98,
+ "channels_per_recording": {
+  "24": 98
+ },
+ "n_subjects": 53,
+ "recordings_per_subject": {
+  "1": 8,
+  "2": 45
+ },
+ "channels_per_subject_max": {
+  "24": 53
+ },
+ "sources_used": {
+  "8": 98
+ },
+ "detectors_used": {
+  "3": 98
+ },
+ "sd_pairs": {
+  "12": 98
+ },
+ "wavelengths": {
+  "761.5,847": 70,
+  "847,761.5": 28
+ },
+ "channel_types_total": {
+  "raw": 2352
+ },
+ "channel_type_sets": {
+  "raw:24": 98
+ },
+ "short_pairs": {
+  "0": 29,
+  "12": 69
+ },
+ "short_how": {
+  "3D distance < 15 mm": 71,
+  "2D distance < 15 mm": 27
+ },
+ "layout_signatures": 2,
+ "layout_main_share": 0.98,
+ "outlier_recordings": [
+  {
+   "file": "sub-17/ses-Left/nirs/sub-17_ses-Left_task-itbscognitive_nirs.snirf",
+   "subject": "17",
+   "why": [
+    "pct_channels_flat_gt50=20.83%",
+    "pct_channels_saturated_gt5=20.83%"
+   ]
+  },
+  {
+   "file": "sub-26/ses-Left/nirs/sub-26_ses-Left_task-itbscognitive_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "pct_channels_flat_gt50=29.17%",
+    "pct_channels_saturated_gt5=20.83%"
+   ]
+  },
+  {
+   "file": "sub-26/ses-Right/nirs/sub-26_ses-Right_task-itbscognitive_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "pct_channels_flat_gt50=25.0%",
+    "pct_channels_saturated_gt5=20.83%"
+   ]
+  },
+  {
+   "file": "sub-30/ses-Right/nirs/sub-30_ses-Right_task-itbscognitive_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "pct_channels_flat_gt50=20.83%",
+    "pct_channels_saturated_gt5=20.83%"
+   ]
+  },
+  {
+   "file": "sub-31/ses-Left/nirs/sub-31_ses-Left_task-itbscognitive_nirs.snirf",
+   "subject": "31",
+   "why": [
+    "pct_channels_flat_gt50=20.83%",
+    "pct_channels_saturated_gt5=33.33%"
+   ]
+  },
+  {
+   "file": "sub-35/ses-Left/nirs/sub-35_ses-Left_task-itbscognitive_nirs.snirf",
+   "subject": "35",
+   "why": [
+    "pct_channels_flat_gt50=25.0%",
+    "pct_channels_saturated_gt5=25.0%"
+   ]
+  },
+  {
+   "file": "sub-71/ses-Left/nirs/sub-71_ses-Left_task-itbscognitive_nirs.snirf",
+   "subject": "71",
+   "why": [
+    "pct_channels_flat_gt50=37.5%",
+    "pct_channels_saturated_gt5=45.83%"
+   ]
+  },
+  {
+   "file": "sub-75/ses-Left/nirs/sub-75_ses-Left_task-itbscognitive_nirs.snirf",
+   "subject": "75",
+   "why": [
+    "pct_channels_saturated_gt5=87.5%"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 8,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 2352,
+  "pct_channels_flat_gt50": 3.444,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 4.634,
+  "sci_median_of_recordings": 0.725699,
+  "cardiac_frac_median_of_recordings": 0.105562,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [
+  "2 channel layouts; main layout in 98% of recordings; 2 recordings differ (0 with another channel count); 2 subjects have >1 layout",
+  "wavelength sets vary: {\"761.5,847\": 70, \"847,761.5\": 28}"
+ ],
+ "layout_verdict": "VARIES",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}
