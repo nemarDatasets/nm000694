@@ -5,5 +5,8 @@
   "NIRSSourceOptodeCount": 8,
   "NIRSDetectorOptodeCount": 3,
   "RecordingDuration": 3497.4,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis",
+  "ManufacturersModelName": "Oxymon Mk II",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to Cz, over left DLPFC, medial prefrontal (midline), right DLPFC (see README)"
 }

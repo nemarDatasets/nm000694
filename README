@@ -65,3 +65,20 @@ Establishing how intermittent theta burst stimulation (iTBS) affects heamodynami
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout VARIES, 8 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.neuroscience.2025.10.006
+
+## Paper and verification
+
+- Paper: Amy Miller (first author) (2025). Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS. Neuroscience. https://doi.org/10.1016/j.neuroscience.2025.10.006
+- Association with this dataset: confirmed (data statement: OSF pxeav record carries the paper's title and holds the paper PDF (Miller et al 2025a) and README_iTBS_fNIRS_2025 / deposit ReferencesAndLinks [...]; N: 45 adults, 15 per age group (young, middle, older) / deposit 53 sub-* folders (YOUNG 23, MIDDLE 15, OLDER 15), 98 sessions/snirf; task: 4 cognitive tasks before and after left or right DLPFC iTBS, two sessions one week apart / deposit TaskName itbscognitive; device: 12-channel Artinis Oxymon Mk II, 3 detectors x 8 transmitters, 120 Hz / deposit SamplingFrequency 10.0; 8 sources, 3 detectors, 12 pairs; 761.5/847 nm; authors: Amy Miller (first author), Allen, Chowdhury, Burke (University of Leeds) / deposit Authors: Burke, Melanie Rose (OSF record creator)).
+- Checked against this deposit at commit f5f2f71976ac (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- No copy of the paper in this deposit: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
+- Agrees (4): placement.n_sources (8); placement.n_detectors (3); placement.n_channels (12); placement.digitized (yes).
+- Filled in from the paper (3): Manufacturer = Artinis in *_nirs.json (98 files) (doi:10.1016/j.neuroscience.2025.10.006, Functional near-infrared spectroscopy (fNIRS), paragraph 37); ManufacturersModelName = Oxymon Mk II in *_nirs.json (98 files) (doi:10.1016/j.neuroscience.2025.10.006, Functional near-infrared spectroscopy (fNIRS), paragraph 37); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to Cz, over left DLPFC, medial prefrontal (midline), right DLPFC (s [...] in *_nirs.json (98 files) (doi:10.1016/j.neuroscience.2025.10.006, TMS protocol, paragraph 40; rule: descriptive).
+- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (6): placement.sd_distance_mm (30); placement.holder (black neoprene head cap); placement.regions (left DLPFC, medial prefrontal (midline), right DLPFC); participants.age_range (young: 19, 25; middle: 44, 59; older: 60, 73); participants.age_unit (years); participants.population (adults, older adults).
+- Disagrees (2): device.sampling_rate_hz: deposit 10, paper 120; participants.n: deposit 53, paper 45. The data were kept; see Known issues.
+- Ethics: stated in the paper (doi:10.1016/j.neuroscience.2025.10.006, Participants, paragraph 29); the quote is withheld by the privacy screen.
+
+## Known issues
+
+- Paper/report check, device.sampling_rate_hz: the paper states 120 (doi:10.1016/j.neuroscience.2025.10.006, Functional near-infrared spectroscopy (fNIRS), paragraph 37); the deposited data show 10 (match note: deposit files are 10 Hz). The data were kept as released (raw data are the reference).
+- Paper/report check, participants.n: the paper states 45 (doi:10.1016/j.neuroscience.2025.10.006, Participants, paragraph 28); the deposited data show 53 (match note: 15 young, 15 middle-aged, 15 older; all retained for analysis; deposit holds 53 (23 young)). The data were kept as released (raw data are the reference).
