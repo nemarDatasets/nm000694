@@ -25,5 +25,8 @@
       "URL": "https://osf.io/pxeav"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroscience.2025.10.006)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroscience.2025.10.006).",
+  "Funding": [
+    "UKRI MRC"
+  ]
 }
