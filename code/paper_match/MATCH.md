@@ -2,7 +2,7 @@
 
 - Paper: Amy Miller (first author) (2025). Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS. Neuroscience. https://doi.org/10.1016/j.neuroscience.2025.10.006
 - Association: confirmed (data statement: OSF pxeav record carries the paper's title and holds the paper PDF (Miller et al 2025a) and README_iTBS_fNIRS_2025 / deposit ReferencesAndLinks [...]; N: 45 adults, 15 per age group (young, middle, older) / deposit 53 sub-* folders (YOUNG 23, MIDDLE 15, OLDER 15), 98 sessions/snirf; task: 4 cognitive tasks before and after left or right DLPFC iTBS, two sessions one week apart / deposit TaskName itbscognitive; device: 12-channel Artinis Oxymon Mk II, 3 detectors x 8 transmitters, 120 Hz / deposit SamplingFrequency 10.0; 8 sources, 3 detectors, 12 pairs; 761.5/847 nm; authors: Amy Miller (first author), Allen, Chowdhury, Burke (University of Leeds) / deposit Authors: Burke, Melanie Rose (OSF record creator)).
-- Match made by the facts lane against commit f5f2f71976acc7f8510ddb68d3a9e86de2fa567f; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit f5f2f71976ac of this dataset.
 - Licence of the copy used: tdm-only (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
