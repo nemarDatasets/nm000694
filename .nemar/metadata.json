@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "fNIRS of cortical plasticity after iTBS across age and hemisphere (Miller et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 53 participants in young, middle-aged and older adult groups, acquired during cognitive tasks before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. The dataset examines how age and hemisphere shape haemodynamic cortical plasticity responses. Tasks covered attention cueing, inhibition, Corsi working memory and sequence learning, recorded across two sessions one week apart. Data are provided as BIDS-NIRS (SNIRF) files. Note: the associated paper reports 45 adults (15 per age group), whereas this deposit contains 53 subjects (98 recordings).",
-  "methods_description": "Recordings were made with a 12-channel Artinis Oxymon Mk II continuous-wave fNIRS system (8 sources, 3 detectors, wavelengths of about 762 and 847 nm). The montage was placed relative to the 10-20 system over left DLPFC, medial prefrontal and right DLPFC. Participants performed four cognitive tasks before and after left or right DLPFC iTBS in two sessions one week apart. Original data were converted to BIDS-NIRS without filtering or resampling.",
+  "title": "fNIRS of cortical plasticity after left or right DLPFC iTBS in young, middle-aged and older adults (Miller et al. 2025)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of cortical haemodynamic responses to cognitive tasks before and after intermittent theta burst stimulation (iTBS) over the left or right dorsolateral prefrontal cortex. Participants were young, middle-aged and older adults. Most participants were tested in two sessions (left and right hemisphere), although not every participant has both sessions (53 subjects, 98 recordings; the associated paper reports 45 adults, 15 per age group, so the deposit contains more subject folders than the paper's sample). The tasks covered attention cueing, inhibition, Corsi working memory and sequence learning. Data were converted to BIDS-NIRS (SNIRF) from the public OSF release (deposited by Melanie Rose Burke), which accompanies the paper by Miller, Allen, Chowdhury and Burke (2025, Neuroscience, doi:10.1016/j.neuroscience.2025.10.006).",
+  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II continuous-wave fNIRS system with 8 sources and 3 detectors (wavelengths about 762 and 847 nm) over the prefrontal cortex. Cognitive tasks were performed before and after left or right DLPFC iTBS in two sessions one week apart. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,21 +19,20 @@
       "term": "intermittent theta burst stimulation"
     },
     {
-      "term": "cortical plasticity"
-    },
-    {
-      "term": "aging"
-    },
-    {
-      "term": "dorsolateral prefrontal cortex"
-    },
-    {
       "term": "Transcranial Magnetic Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
     },
     {
-      "term": "working memory"
+      "term": "neuroplasticity"
+    },
+    {
+      "term": "dorsolateral prefrontal cortex"
+    },
+    {
+      "term": "Aging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -68,13 +67,21 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "UKRI MRC"
+    },
+    {
+      "funder_name": "Medical Research Council (UK Research and Innovation)"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
   "sizes": [
-    "2.09 GB (103 files)"
+    "2.09 GB (104 files)"
   ],
   "formats": [
     ".docx",
@@ -90,13 +97,5 @@
     ".xlsx",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "UKRI MRC"
-    },
-    {
-      "funder_name": "Medical Research Council"
-    }
-  ],
-  "source_hash": "4049dc4b5eb69cdb8bd6b67383333100bfe1f34180015fe635b4e9de52262675"
+  "source_hash": "ea01ddfd58ca5f506083ea9b9c5018cd231da059f842680f3b817ad6a2f15936"
 }
