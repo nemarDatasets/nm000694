@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "fNIRS of cortical plasticity after left or right DLPFC iTBS in young, middle-aged and older adults (Miller et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of cortical haemodynamic responses to cognitive tasks before and after intermittent theta burst stimulation (iTBS) over the left or right dorsolateral prefrontal cortex. Participants were young, middle-aged and older adults. Most participants were tested in two sessions (left and right hemisphere), although not every participant has both sessions (53 subjects, 98 recordings; the associated paper reports 45 adults, 15 per age group, so the deposit contains more subject folders than the paper's sample). The tasks covered attention cueing, inhibition, Corsi working memory and sequence learning. Data were converted to BIDS-NIRS (SNIRF) from the public OSF release (deposited by Melanie Rose Burke), which accompanies the paper by Miller, Allen, Chowdhury and Burke (2025, Neuroscience, doi:10.1016/j.neuroscience.2025.10.006).",
-  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II continuous-wave fNIRS system with 8 sources and 3 detectors (wavelengths about 762 and 847 nm) over the prefrontal cortex. Cognitive tasks were performed before and after left or right DLPFC iTBS in two sessions one week apart. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from young, middle-aged and older adults performing cognitive tasks before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. It covers attention cueing, inhibition, Corsi working memory and sequence learning, recorded in two sessions one week apart. The data were converted to BIDS-NIRS (SNIRF format) from a public OSF release and support investigation of age and hemispheric differences in cortical plasticity. Note: the associated paper reports 45 adults (15 per age group), while the deposit contains 53 subject folders (98 recordings); both figures are documented in the README.",
+  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II system with 8 sources and 3 detectors (wavelengths about 762 and 847 nm) placed over prefrontal cortex relative to the 10-20 system. Participants in three age groups completed four cognitive tasks before and after left or right DLPFC iTBS in two sessions. The original files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,30 +19,23 @@
       "term": "intermittent theta burst stimulation"
     },
     {
+      "term": "dorsolateral prefrontal cortex"
+    },
+    {
+      "term": "cortical plasticity"
+    },
+    {
+      "term": "aging"
+    },
+    {
       "term": "Transcranial Magnetic Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
     },
     {
-      "term": "neuroplasticity"
-    },
-    {
-      "term": "dorsolateral prefrontal cortex"
-    },
-    {
-      "term": "Aging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     }
   ],
   "related_identifiers": [
@@ -72,7 +65,7 @@
       "funder_name": "UKRI MRC"
     },
     {
-      "funder_name": "Medical Research Council (UK Research and Innovation)"
+      "funder_name": "UK Research and Innovation, Medical Research Council"
     }
   ],
   "resource_type_general": "Dataset",
@@ -97,5 +90,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "ea01ddfd58ca5f506083ea9b9c5018cd231da059f842680f3b817ad6a2f15936"
+  "source_hash": "f45853538b996bf0bbcd9632868c11e1041fb3668fc01b6c08fd241e53962a90"
 }
