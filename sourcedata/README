@@ -21,3 +21,7 @@ Every original file was screened (archives and office files member by member, HD
 
 - Not included as PDF (download_failed: PDF download failed). Citation: Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS, Neuroscience 2025, https://doi.org/10.1016/j.neuroscience.2025.10.006.
 
+
+## Changes in version 1.0.16 (2026-11-29)
+
+Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.16 for the list. The upstream record (SourceDatasets) still holds the original files.
