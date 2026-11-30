@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal haemodynamic responses to cognitive tasks before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. Participants were young, middle-aged and older adults, which allows age and hemispheric differences in cortical plasticity to be compared. The tasks covered attention cueing, inhibition, Corsi working memory and sequence learning. The data are converted to BIDS-NIRS (SNIRF) from an OSF release.",
-  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II continuous-wave system with 8 sources and 3 detectors (about 30 mm separation) at two wavelengths (about 762 and 847 nm), placed over prefrontal cortex relative to the 10-20 system. Participants completed four cognitive tasks before and after left or right DLPFC iTBS, in two sessions one week apart.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal haemodynamic responses to cognitive tasks before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. Participants were young, middle-aged and older adults, and each completed two sessions, one per hemisphere. The tasks covered attention cueing, inhibition, Corsi working memory and sequence learning. The data were used to study age and hemispheric differences in cortical plasticity.",
+  "methods_description": "A 12-channel Artinis Oxymon Mk II continuous-wave fNIRS system (8 sources, 3 detectors, wavelengths of about 762 and 847 nm) recorded over prefrontal cortex. Recordings were made before and after left or right DLPFC iTBS in two sessions one week apart. Source recordings were converted to BIDS-NIRS (SNIRF format) without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,9 +24,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
     },
     {
-      "term": "Neuronal Plasticity",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
+      "term": "cortical plasticity"
     },
     {
       "term": "dorsolateral prefrontal cortex"
@@ -35,6 +33,9 @@
       "term": "Aging",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+    },
+    {
+      "term": "hemispheric differences"
     }
   ],
   "related_identifiers": [
@@ -83,5 +84,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "f67dc1c5d561f414f3231dc18404fce19e41b1d8afb232dc5f6f056f828938a9"
+  "source_hash": "d1d9f6e5716cfd89e5e7d7638c01d4835a2c7a4942e903b4a9f2d2d0ed4b7f89"
 }
