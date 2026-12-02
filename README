@@ -1,4 +1,4 @@
-# fNIRS of cortical plasticity after left or right DLPFC iTBS in young, middle-aged and older adults (Miller et al. 2025)
+# Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuroscience.2025.10.006-blue)](https://doi.org/10.1016/j.neuroscience.2025.10.006)
 
@@ -7,6 +7,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 ## Original description (repository metadata, shortened)
 
 Establishing how intermittent theta burst stimulation (iTBS) affects heamodynamic responses to cognitive tasks in the brain and interacts with
+
+
+## Citation and contact
+
+Burke, Melanie Rose. "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS". https://osf.io/pxeav. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -17,6 +22,17 @@ Establishing how intermittent theta burst stimulation (iTBS) affects heamodynami
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1016/j.neuroscience.2025.10.006 (Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS) [dataset config (reviewed)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: University of Leeds Ethics Committee (PSYC-347).
+
+
+## At a glance
+
+- 53 participant(s); 98 SNIRF recording(s); task(s): itbscognitive; device (sidecar): Artinis Oxymon Mk II; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
