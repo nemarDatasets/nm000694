@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal haemodynamic responses to cognitive tasks before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. Participants were young, middle-aged and older adults, and each completed two sessions, one per hemisphere. The tasks covered attention cueing, inhibition, Corsi working memory and sequence learning. The data were used to study age and hemispheric differences in cortical plasticity.",
-  "methods_description": "A 12-channel Artinis Oxymon Mk II continuous-wave fNIRS system (8 sources, 3 detectors, wavelengths of about 762 and 847 nm) recorded over prefrontal cortex. Recordings were made before and after left or right DLPFC iTBS in two sessions one week apart. Source recordings were converted to BIDS-NIRS (SNIRF format) without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings examining how intermittent theta burst stimulation (iTBS) over the left or right dorsolateral prefrontal cortex affects haemodynamic responses during cognitive tasks. Participants from young, middle-aged and older age groups were recorded before and after stimulation in two sessions one week apart. The data are provided in BIDS-NIRS format (SNIRF) with 53 participants and 98 recordings. Note: the associated paper reports 45 adults (15 per age group), whereas this deposit contains 53 subject folders.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a 12-channel Artinis Oxymon Mk II (8 sources, 3 detectors, wavelengths about 762 and 847 nm) at 10 Hz. Participants performed cognitive tasks (attention cueing, inhibition, Corsi working memory, sequence learning) before and after left or right DLPFC iTBS in two sessions one week apart. SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,23 +19,35 @@
       "term": "intermittent theta burst stimulation"
     },
     {
-      "term": "Transcranial Magnetic Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+      "term": "cortical plasticity"
     },
     {
-      "term": "cortical plasticity"
+      "term": "aging"
     },
     {
       "term": "dorsolateral prefrontal cortex"
     },
     {
-      "term": "Aging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+      "term": "hemispheric differences"
     },
     {
-      "term": "hemispheric differences"
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "inhibition"
+    },
+    {
+      "term": "Transcranial Magnetic Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -63,6 +75,9 @@
   "funding_references": [
     {
       "funder_name": "UKRI MRC"
+    },
+    {
+      "funder_name": "Medical Research Council"
     }
   ],
   "resource_type_general": "Dataset",
@@ -84,5 +99,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "d1d9f6e5716cfd89e5e7d7638c01d4835a2c7a4942e903b4a9f2d2d0ed4b7f89"
+  "source_hash": "99e56d5d6001ddfb91a1687d5fbb3b71bddfc9c2d71360be23e79e408a1ca995"
 }
