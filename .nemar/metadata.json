@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from healthy young, middle-aged and older adults performing a cognitive task battery (attention, anti-saccade inhibition, Corsi-back working memory, sequence learning) in the context of intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. The paper describes recordings before and after iTBS, but the pre/post structure is not documented in the files: each SNIRF file is one session (one stimulated hemisphere), and the release does not say which part of a file or which marker belongs to which task or time point. The release holds 53 participants (23 young, 15 middle-aged, 15 older) and 98 recordings (53 in session Left, 45 in session Right), whereas the associated paper reports 45 participants (15 per group). Fifteen young, 15 middle-aged and 15 older participants have both sessions; eight additional young participants (numbers 58, 60, 68, 70, 71, 72, 73, 76) have only a Left session and are not mentioned in the paper. The dataset is a BIDS-NIRS (SNIRF) conversion of an OSF release.",
-  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II continuous-wave system (8 sources, 3 detectors, 12 source-detector pairs, two wavelengths, 24 channels per file) with optodes in a neoprene cap over the prefrontal cortex. According to the paper, each participant attended two sessions one week apart, receiving iTBS to the left or right DLPFC, with fNIRS recorded during the cognitive tasks (not during stimulation) before and after stimulation. The files are stored at 10 Hz, whereas the paper states a recording frequency of 120 Hz; the release does not explain this difference and the conversion did not resample. The OSF record lists Melanie Rose Burke as its only creator; the associated paper (Miller, Allen, Chowdhury, Burke) has four authors but is a separate publication, and covers only 45 of the 53 participants in this dataset.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from healthy young, middle-aged and older adults performing four cognitive tasks (attention, anti-saccade inhibition, Corsi-back working memory, sequence learning) before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. The dataset supports investigation of age and hemispheric differences in cortical plasticity and haemodynamic responses. It is a BIDS-NIRS (SNIRF) conversion of an OSF project release. Note that the dataset holds 53 participants (23 young, 15 middle-aged, 15 older), whereas the associated paper reports 45 (15 per group); eight additional young participants have a left-session recording only and are not described in the paper. The OSF record lists Melanie Rose Burke as its only creator, while the associated paper has four authors (Miller, Allen, Chowdhury, Burke).",
+  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II continuous-wave system (8 sources, 3 detectors, two wavelengths, 761.5 and 847 nm) with optodes in a neoprene cap over the prefrontal cortex at about 30 mm separation. Each participant attended two sessions one week apart, with iTBS to the left or right DLPFC in each. fNIRS was recorded during the cognitive tasks before and after stimulation, not during stimulation.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,32 +19,40 @@
       "term": "near-infrared spectroscopy"
     },
     {
+      "term": "dorsolateral prefrontal cortex"
+    },
+    {
       "term": "intermittent theta burst stimulation"
     },
     {
       "term": "Transcranial Magnetic Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Neuronal Plasticity",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "aging"
     },
     {
-      "term": "neuroplasticity"
+      "term": "hemispheric differences"
     },
     {
-      "term": "hemispheric differences"
+      "term": "attention"
+    },
+    {
+      "term": "anti-saccade inhibition"
     },
     {
       "term": "working memory"
     },
     {
-      "term": "attention"
+      "term": "sequence learning"
     }
   ],
   "related_identifiers": [
@@ -74,7 +82,7 @@
       "funder_name": "UKRI MRC"
     },
     {
-      "funder_name": "UK Research and Innovation - Medical Research Council (UKRI MRC)"
+      "funder_name": "Medical Research Council"
     }
   ],
   "resource_type_general": "Dataset",
@@ -91,5 +99,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "31dea75c2e693f4c5777ae668693c6afdedc39b6e28272607a074f25d10dcf73"
+  "source_hash": "51528280d645579c06446837eba58f82c5aac2077211a1711efd8d08cef9927d"
 }
