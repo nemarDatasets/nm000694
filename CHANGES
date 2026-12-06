@@ -1,3 +1,6 @@
+1.0.20 2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+
 1.0.19 2026-12-06
   - README rewritten in full: upstream record and paper cited with DOIs, participant and recording counts and how they relate to the paper (53 participants here against 45 in the paper), task label, events, header changes, what was left out, ethics quote and licence. The earlier statement that the licence was not yet confirmed is removed; the OSF record states CC-BY-4.0.
   - Removed the archive sourcedata/osf_pxeav/Data/Raw Data/Raw fNIRS data.zip (the BIDS recordings were converted from it; it remains at the OSF record), the manifests and exclusion list of sourcedata/osf_pxeav, sourcedata/subject_map.tsv (it only repeated the participant number), code/qc, code/review, code/pipeline, code/paper_match, code/track2, code/summary.json, the scripts for surveying candidate sources under code/conversion and the conversion inputs. The five text tables derived from the authors' spreadsheet were removed together with sourcedata/ and code/.

@@ -1,11 +1,13 @@
 {
   "onset": {
     "Description": "Onset of the marker in seconds from the first sample of the recording (SNIRF stim onset minus time[0]; time[0] is 0 in every file).",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event onset"
   },
   "duration": {
     "Description": "Duration of the marker as stored in the SNIRF stim group (10 s for 1279 markers and 5 s for 541 markers).",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event duration"
   },
   "trial_type": {
     "Description": "Marker name exactly as stored in the SNIRF stim group of the source recording. The release README and the paper describe four cognitive tasks (attention cueing, anti-saccade inhibition, Corsi-back working memory, sequence learning) recorded before and after iTBS, but neither documents which marker name belongs to which task, block or time point, so no meaning is given here.",
@@ -39,9 +41,11 @@
       "K": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
       "L": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
       "Z": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream."
-    }
+    },
+    "LongName": "Event category"
   },
   "value": {
-    "Description": "Third column of the SNIRF stim row (amplitude), as stored; it is 1.0 for every marker and is not a trigger code."
+    "Description": "Third column of the SNIRF stim row (amplitude), as stored; it is 1.0 for every marker and is not a trigger code.",
+    "LongName": "Event marker value"
   }
 }
