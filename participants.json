@@ -1,8 +1,13 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label. It is the participant number that starts every recording file name of the OSF release (6 to 76, zero-padded to two digits); initials and ages that appear in the release's file and folder names are not used."
   },
   "group": {
-    "Description": "Group as given in the source"
+    "Description": "Age group as given by the release's YOUNG, MIDDLE and OLDER folders. The release README gives the ranges Young 19-25, Middle-aged 45-60 and Older 60+ years; the paper reports 19-25, 44-59 and 60-73 years for its 15 participants per group.",
+    "Levels": {
+      "YOUNG": "Young adults",
+      "MIDDLE": "Middle-aged adults",
+      "OLDER": "Older adults"
+    }
   }
 }

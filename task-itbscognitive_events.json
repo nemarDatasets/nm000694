@@ -1,16 +1,47 @@
 {
   "onset": {
-    "Description": "Onset of the event relative to the first sample of the SNIRF time vector (SNIRF stim onsets minus time[0])",
+    "Description": "Onset of the marker in seconds from the first sample of the recording (SNIRF stim onset minus time[0]; time[0] is 0 in every file).",
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Description": "Duration of the marker as stored in the SNIRF stim group (10 s for 1279 markers and 5 s for 541 markers).",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Marker name exactly as stored in the SNIRF stim group of the source recording. The release README and the paper describe four cognitive tasks (attention cueing, anti-saccade inhibition, Corsi-back working memory, sequence learning) recorded before and after iTBS, but neither documents which marker name belongs to which task, block or time point, so no meaning is given here.",
+    "Levels": {
+      "A": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "A1": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "A2": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "B": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "B1": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "B2": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "C": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "C1": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "C2": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "D": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "D1": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "D2": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "E": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "E1": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "E2": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "F": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "F1": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "F2": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "G": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "G1": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "G2": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "H": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "H1": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "H2": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "I": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "J": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "K": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "L": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream.",
+      "Z": "Marker name stored in the SNIRF stim group of the source recording; its meaning is not documented upstream."
+    }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Third column of the SNIRF stim row (amplitude), as stored; it is 1.0 for every marker and is not a trigger code."
   }
 }

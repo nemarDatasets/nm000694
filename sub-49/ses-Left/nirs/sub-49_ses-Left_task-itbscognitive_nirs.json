@@ -1,5 +1,6 @@
 {
   "TaskName": "itbscognitive",
+  "TaskDescription": "Cognitive task battery performed while fNIRS was recorded, before and after intermittent theta-burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex: an attention task (Posner cueing paradigm), an anti-saccade inhibition task, a Corsi-back working-memory task and a sequence-learning task, in randomised order (paper: Miller et al. 2025, Neuroscience 587, 169-178). The release does not state which marker letter belongs to which task.",
   "SamplingFrequency": 10.0,
   "NIRSChannelCount": 24,
   "NIRSSourceOptodeCount": 8,
@@ -8,5 +9,7 @@
   "RecordingType": "continuous",
   "Manufacturer": "Artinis",
   "ManufacturersModelName": "Oxymon Mk II",
-  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to Cz, over left DLPFC, medial prefrontal (midline), right DLPFC (see README)"
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to Cz, over left DLPFC, medial prefrontal (midline), right DLPFC (see README)",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
 }

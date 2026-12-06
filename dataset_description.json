@@ -15,8 +15,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "f39c2bb7ec",
-      "CodeURL": "https://github.com/nemarDatasets/nm000694/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Conversion of the OSF release to BIDS-NIRS (SNIRF); its code is not part of this dataset"
     }
   ],
   "SourceDatasets": [
@@ -25,12 +24,12 @@
       "URL": "https://osf.io/pxeav"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroscience.2025.10.006).",
+  "HowToAcknowledge": "Please cite the OSF record (doi:10.17605/osf.io/pxeav) and the associated paper (doi:10.1016/j.neuroscience.2025.10.006).",
   "Funding": [
     "UKRI MRC"
   ],
   "EthicsApprovals": [
-    "University of Leeds Ethics Committee (PSYC-347)"
+    "The study was approved by the University of Leeds Ethics Committee on 29/10/2021 (PSYC-347)"
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }

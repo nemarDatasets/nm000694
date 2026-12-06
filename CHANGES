@@ -1,3 +1,12 @@
+1.0.19 2026-12-06
+  - README rewritten in full: upstream record and paper cited with DOIs, participant and recording counts and how they relate to the paper (53 participants here against 45 in the paper), task label, events, header changes, what was left out, ethics quote and licence. The earlier statement that the licence was not yet confirmed is removed; the OSF record states CC-BY-4.0.
+  - Removed the archive sourcedata/osf_pxeav/Data/Raw Data/Raw fNIRS data.zip (the BIDS recordings were converted from it; it remains at the OSF record), the manifests and exclusion list of sourcedata/osf_pxeav, sourcedata/subject_map.tsv (it only repeated the participant number), code/qc, code/review, code/pipeline, code/paper_match, code/track2, code/summary.json, the scripts for surveying candidate sources under code/conversion and the conversion inputs. The five text tables derived from the authors' spreadsheet were removed together with sourcedata/ and code/.
+  - Channels: 81 channels whose recorded value does not change between consecutive samples for at least half of the recording are marked bad in channels.tsv (29 recordings), with a status_description column.
+  - Sidecars: TaskDescription (from the paper), SoftwareFilters and HardwareFilters (n/a: the headers hold no filter history) added to the 98 *_nirs.json files. participants.json and task-itbscognitive_events.json now describe their columns; marker names are described as not documented upstream.
+  - dataset_description.json: EthicsApprovals is now the exact sentence of the paper; HowToAcknowledge names the OSF record and the paper; GeneratedBy no longer points to a code folder; Version 1.0.19 (was 1.0.18).
+  - Name is "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS", the exact title of the OSF record. Entries 1.0.2 and 1.0.9 below record shorter Names; the record title was restored afterwards without a CHANGES entry. Older entries are kept unchanged below.
+  - No signal, time vector, stim group or event was changed.
+
 1.0.18 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.

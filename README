@@ -2,102 +2,54 @@
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuroscience.2025.10.006-blue)](https://doi.org/10.1016/j.neuroscience.2025.10.006)
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## What this dataset is
 
-## Original description (repository metadata, shortened)
+This dataset holds functional near-infrared spectroscopy (fNIRS) recordings of healthy young, middle-aged and older adults who performed four cognitive tasks before and after intermittent theta burst stimulation (iTBS) of the left or the right dorsolateral prefrontal cortex (DLPFC). It is a BIDS-NIRS conversion (BIDS 1.10, SNIRF files) of the OSF project "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS" by Melanie Rose Burke (DOI 10.17605/osf.io/pxeav, https://osf.io/pxeav). The OSF record describes itself in one sentence, quoted here as written: "Establishing how intermittent theta burst stimulation (iTBS) affects heamodynamic responses to cognitive tasks in the brain and interacts with age." The OSF record carries no version number; the files converted are the four files of the record as listed on 2026-12-06 (the record was last modified on 2026-02-03). The conversion started from the archive "Data/Raw Data/Raw fNIRS data.zip" (1,105,987,720 bytes, SHA-256 3b9a1c95b1aa16134c5583a501890713e071ee9bad74a03a8315bfc0b2014485 as published by OSF).
 
-Establishing how intermittent theta burst stimulation (iTBS) affects heamodynamic responses to cognitive tasks in the brain and interacts with
+The recordings are described by the paper Miller A, Allen R, Chowdhury R, Burke M (2025), "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS", Neuroscience 587, 169-178, https://doi.org/10.1016/j.neuroscience.2025.10.006. Please cite the OSF record and the paper. The OSF record lists Melanie Rose Burke as its only creator, so she is the only author named in dataset_description.json; the paper has four authors.
 
+## Participants, recordings and how they relate to the paper
 
-## Citation and contact
+- participants.tsv lists 53 participants; the group column has YOUNG 23, MIDDLE 15 and OLDER 15. The participant label is the participant number that starts every recording file name of the OSF release (6 to 76); initials and ages that appear in the release's file and folder names are not used.
+- The tree holds 98 SNIRF recordings: 53 in session Left and 45 in session Right, with a total duration of 93.663 hours (the sum of the time vectors of the 98 SNIRF files, each recording counted once). Recordings last between 46 and 79 minutes.
+- The paper reports 45 adults, 15 in each of the three age groups, and states that all 15 per group were retained for analysis. The OSF release holds more young participants than that: the young participants of the paper (fifteen) have a Left and a Right recording, and eight further young participants (numbers 58, 60, 68, 70, 71, 72, 73 and 76) have a Left recording only. Those eight recordings are stored only inside the archive YOUNG.7z of the release and are not mentioned in the paper. They are kept here because they are recordings of the release, so the 53 participants of this dataset do not match the 45 of the paper; the release and the paper do not explain the difference.
+- Session labels give the hemisphere that received iTBS and that the source folder names: ses-Left is the session with left-DLPFC iTBS and ses-Right the session with right-DLPFC iTBS. The paper states that every participant attended two sessions one week apart, stimulated on one hemisphere each; forty-five participants have both sessions here and the eight young participants above have one.
+- The paper reports age ranges of 19-25 (young), 44-59 (middle-aged) and 60-73 years (older) for its fifteen participants per group; the release README gives Young 19-25, Middle-aged 45-60 and Older 60+. No individual age or sex is deposited.
 
-Burke, Melanie Rose. "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS". https://osf.io/pxeav. This deposit is a signal-identical BIDS conversion of that release.
+## Task label
 
-## Source
+There is one task label, task-itbscognitive. It stands for the cognitive task battery done with fNIRS before and after iTBS. According to the paper it comprised an attention task (a Posner cueing paradigm with 30 cued and 30 uncued trials), an anti-saccade inhibition task (30 anti-saccade and 30 pro-saccade trials), a Corsi-back working-memory task (24 trials) and a sequence-learning task (10 sequence sets), each lasting a few minutes, in randomised order. fNIRS was recorded during the tasks and not during the stimulation. The paper states that fNIRS was recorded during the tasks before and after iTBS. Each SNIRF file is one session (one hemisphere); the release does not say which part of a file or which marker letter belongs to which task or time point (see Events).
 
-- Repository: osf (osf:pxeav)
-- Dataset DOI: https://doi.org/10.17605/osf.io/pxeav
-- URL: https://osf.io/pxeav
-- Creators (repository metadata): Burke, Melanie Rose
-- Publication year: 2026
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1016/j.neuroscience.2025.10.006 (Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS) [dataset config (reviewed)]
+## Recording and what the files contain
 
-
-## Licence and ethics status (2026-12-01)
-
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: University of Leeds Ethics Committee (PSYC-347).
-
-
-## At a glance
-
-- 53 participant(s); 98 SNIRF recording(s); task(s): itbscognitive; device (sidecar): Artinis Oxymon Mk II; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 98 of 98 selected (snirf files in the release); subjects: 53; total duration: 93.663 h.
-- fNIRS recording files found by the census, by format: {'snirf': 98, 'nirs': 97, 'listing_copies': 15}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 249, 'nirs': 111, 'inp': 44, 'orig': 15, 'sd': 6, 'cfg': 6, 'xlsx': 5, 'log': 2, 'png': 2, 'bat': 2, 'vox': 2, 'fw_all_start': 1, 'fw_all_stop': 1, 'pdf': 1, 'docx': 1}. They stay available from the source repository.
-- The source spreadsheet iTBS_fNIRS_2025.xlsx (group-level GLM results and MNI coordinates of the source-detector positions) and the Homer .nirs files (one per recording that also has a SNIRF file) are not converted.
-- Tasks (BIDS task labels): itbscognitive.
-- Wavelengths (census, nm): 762; 847.
-- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 2352}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 53 converted subjects. Columns group come from the source participants.tsv or the recording file headers (53 subjects).
-- group is the age group from the source folders (YOUNG 19-25, MIDDLE 45-60, OLDER 60+ years per the source README).
-- Sessions Left and Right are the hemisphere (left or right DLPFC iTBS and recording) from the source folders.
-
-## Conversion
-
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 at conversion and later set to 1 January of the recording year (see CHANGES; set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 98 of 98 converted files open with mne.io.read_raw_snirf (MNE-Python).
-
-## Optode positions
-
-- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
-- Census position class: (b) 3D positions, subject/unstated frame.
+- Device (from the paper): a 12-channel Artinis Oxymon Mk II system with 8 sources and 3 detectors, 12 source-detector pairs, two wavelengths (761.5 and 847 nm in the files), so 24 channels in each file. Optodes were mounted in a neoprene cap over the left, medial and right prefrontal cortex with about 30 mm between source and detector (paper).
+- Sampling rate: every file has a 10 Hz time vector (10.0 in the sidecars). The paper states a recording frequency of 120 Hz. The release does not say how the 10 Hz files were obtained; the conversion did not resample.
+- Signal type: SNIRF data type 1 (continuous-wave amplitude); channels.tsv gives type NIRSCWAMPLITUDE and units n/a because the SNIRF files carry no data unit. The files also carry eight auxiliary series (aux1 to aux8) that the release does not describe and that are not listed in channels.tsv.
+- Raw versus processed: the OSF release README describes preprocessing (motion correction, band-pass filtering, baseline correction, Beer-Lambert conversion, GLM) as steps to be done after downloading, and the SNIRF files hold amplitude data, so DatasetType is "raw". The SNIRF headers contain no filter or decimation history, so SoftwareFilters and HardwareFilters are n/a. The paper applied its own band-pass (0.001-0.25 Hz) and 1 Hz down-sampling in its analysis pipeline; none of that was applied by this conversion.
+- Channels marked bad: 81 of the 2352 channels (in 29 recordings) have a recorded value that does not change between consecutive samples for at least half of the recording (stuck or saturated channels); they are marked "bad" in channels.tsv with that reason. No other channel was marked; channel quality was not otherwise assessed (the paper used a separate quality criterion of 70 % signal quality that is not reproduced here).
+- Optode positions: the SNIRF files store a flat 2-D probe layout, and optodes.tsv gives x and y of that layout with z n/a; these are layout coordinates, not anatomical positions. Their length unit is mm in 88 files and cm in 10 files. Computed from these positions, the source-detector distances are 3-3.5 mm in 69 recordings, 35 mm in 19 and 30 mm in 10 (the cm files), while the paper states about 30 mm; a Beer-Lambert conversion that takes distances from these positions would therefore be wrong in many recordings, and the paper's or release's distance should be used. The release's spreadsheet iTBS_fNIRS_2025.xlsx (sheet "MNI coordinates", described in the release README as source-detector positions with brain areas) lists MNI coordinates for twelve source-detector pairs; they are not written into the BIDS files.
+- Time unit: 70 of the 98 SNIRF files declare the time unit "unknown" and 28 declare "s"; read as seconds, all give 10 Hz and the durations above.
 
 ## Events
 
-- 1820 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- 873 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
-- Stimulus names are single letters (A-L) as stored in the source files; per the source README the recordings cover attention cueing, inhibition, Corsi working memory and sequence learning before and after iTBS; the letter-to-task mapping is not stated in the release.
-- Condition labels found by the census: J; I; E; F; A; B; H; C; G; D; A1; G1.
+- Each recording has an events.tsv (98 files, 1820 events in all) built from the markers stored in its SNIRF stim groups: onset in seconds from the first sample, duration as stored (10 s for 1279 events and 5 s for 541), trial_type equal to the marker name, and value equal to the stored amplitude (1.0 for all events). In the SNIRF files of the release, 873 of the 2693 stim rows repeat another row exactly (the same stim group is stored twice under different group names), and 106 stim groups hold only a single 0 instead of an event table; each distinct event is listed once and the empty groups give no event.
+- Marker names are single letters A to L in almost all files (a single Z occurs once), and the names A1 to H1 and A2 to H2 occur in three recordings only. Neither the OSF release nor the paper says what the letters stand for, so task-itbscognitive_events.json gives every marker name with the description "not documented upstream" and no meaning is assigned. The SNIRF stim groups of the source files are unchanged.
 
-## Known gaps
+## What was converted, what was changed in the headers, what was left out
 
-- probe.snirf files in the release are probe definitions without signal data and are not converted.
-- the SNIRF probe lists 6 source labels for 8 source positions (as in the source files).
+- Converted: the 98 SNIRF recordings of the release that contain signal data (90 stored as files of the archive "Raw fNIRS data.zip" and 8 stored inside the archive YOUNG.7z within it). The data and time arrays of all 98 converted SNIRF files were compared with the source files and are identical.
+- Changed in the SNIRF headers: the /nirs/metaDataTags group was rewritten so that SubjectID is the BIDS participant label, MeasurementDate is set to 1 January of the recording year (the release stores full dates), and only FrequencyUnit, LengthUnit, MeasurementDate, MeasurementTime (time of day), SubjectID and TimeUnit are kept. Signals, time vectors, probe and stim groups were not edited.
+- Added by this curation: TaskDescription, SoftwareFilters and HardwareFilters in the *_nirs.json sidecars; the status and status_description columns of channels.tsv; the descriptions in participants.json and task-itbscognitive_events.json.
+- Left out of this dataset, all still available at the OSF record: the archive "Raw fNIRS data.zip" itself, which also holds Homer .nirs copies of the recordings, Homer derivative .mat files, per-recording event tables, probe-definition SNIRF files without signal data, and AtlasViewer and Homer configuration and log files; the paper PDF "Miller et al (2025a).pdf" and the OSF README "README_iTBS_fNIRS_2025.docx" (documents are not deposited); and the spreadsheet iTBS_fNIRS_2025.xlsx with the paper's group-level GLM results. This dataset therefore has no sourcedata/ and no code/ folder; versions before 1.0.19 carried them (see CHANGES). The converter that wrote the BIDS files is named in GeneratedBy (fnirs_bids converter, commit f39c2bb7ec); its code is not deposited.
 
-## Source data, code and quality checks (version 1.0.3)
+## Ethics
 
-- sourcedata/osf_pxeav/: the original release files as downloaded, except for the de-identification edits listed in CHANGES (recording dates in the files and archives listed there set to 1 January of the recording year; images, documents and editor debris removed; spreadsheets converted to .tsv text) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout VARIES, 8 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.neuroscience.2025.10.006
+The ethics approval is quoted from the Participants section of the dataset's own paper (doi:10.1016/j.neuroscience.2025.10.006, p. 169-170): "The study was approved by the University of Leeds Ethics Committee on 29/10/2021 (PSYC-347)". The same sentence of the paper continues that the study fully abided by the British Psychological Society Code of Human Research Ethics and the Declaration of Helsinki, and the paper states that participants provided written informed consent. The quoted text is the value of EthicsApprovals in dataset_description.json.
 
-## Paper and verification
+## Licence
 
-- Paper: Amy Miller (first author) (2025). Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS. Neuroscience. https://doi.org/10.1016/j.neuroscience.2025.10.006
-- Association with this dataset: confirmed (data statement: OSF pxeav record carries the paper's title and holds the paper PDF (Miller et al 2025a) and README_iTBS_fNIRS_2025 / deposit ReferencesAndLinks [...]; N: 45 adults, 15 per age group (young, middle, older) / deposit 53 sub-* folders (YOUNG 23, MIDDLE 15, OLDER 15), 98 sessions/snirf; task: 4 cognitive tasks before and after left or right DLPFC iTBS, two sessions one week apart / deposit TaskName itbscognitive; device: 12-channel Artinis Oxymon Mk II, 3 detectors x 8 transmitters, 120 Hz / deposit SamplingFrequency 10.0; 8 sources, 3 detectors, 12 pairs; 761.5/847 nm; authors: Amy Miller (first author), Allen, Chowdhury, Burke (University of Leeds) / deposit Authors: Burke, Melanie Rose (OSF record creator)).
-- Checked against this deposit at commit f5f2f71976ac (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- No copy of the paper in this deposit: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
-- Agrees (4): placement.n_sources (8); placement.n_detectors (3); placement.n_channels (12); placement.digitized (yes).
-- Filled in from the paper (3): Manufacturer = Artinis in *_nirs.json (98 files) (doi:10.1016/j.neuroscience.2025.10.006, Functional near-infrared spectroscopy (fNIRS), paragraph 37); ManufacturersModelName = Oxymon Mk II in *_nirs.json (98 files) (doi:10.1016/j.neuroscience.2025.10.006, Functional near-infrared spectroscopy (fNIRS), paragraph 37); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to Cz, over left DLPFC, medial prefrontal (midline), right DLPFC (s [...] in *_nirs.json (98 files) (doi:10.1016/j.neuroscience.2025.10.006, TMS protocol, paragraph 40; rule: descriptive).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (6): placement.sd_distance_mm (30); placement.holder (black neoprene head cap); placement.regions (left DLPFC, medial prefrontal (midline), right DLPFC); participants.age_range (young: 19, 25; middle: 44, 59; older: 60, 73); participants.age_unit (years); participants.population (adults, older adults).
-- Disagrees (2): device.sampling_rate_hz: deposit 10, paper 120; participants.n: deposit 53, paper 45. The data were kept; see Known issues.
-- Ethics: stated in the paper (doi:10.1016/j.neuroscience.2025.10.006, Participants, paragraph 29); the quote is withheld by the privacy screen.
+The OSF record states the licence "CC-By Attribution 4.0 International" (DataCite rights: cc-by-4.0, https://creativecommons.org/licenses/by/4.0/legalcode). This dataset is distributed under CC-BY-4.0; the full text is in LICENSE. The licence of the paper (CC BY 4.0 according to Crossref) is separate from the data licence.
 
-## Known issues
+## Funding
 
-- Paper/report check, device.sampling_rate_hz: the paper states 120 (doi:10.1016/j.neuroscience.2025.10.006, Functional near-infrared spectroscopy (fNIRS), paragraph 37); the deposited data show 10 (match note: deposit files are 10 Hz). The data were kept as released (raw data are the reference).
-- Paper/report check, participants.n: the paper states 45 (doi:10.1016/j.neuroscience.2025.10.006, Participants, paragraph 28); the deposited data show 53 (match note: 15 young, 15 middle-aged, 15 older; all retained for analysis; deposit holds 53 (23 young)). The data were kept as released (raw data are the reference).
-- Source-detector distances (OmniNIRS deposit check, 2026-11-12): the optode positions in the SNIRF files are the flat 2-D probe layout of the source files (see Optode positions); with their LengthUnit (mm) they give a source-detector distance of 3-3.5 mm in 69 of the 98 recordings; the other 29 (LengthUnit cm in 10, mm in 19) give 30-35 mm. A modified Beer-Lambert conversion that takes the distance from these positions scales HbO/HbR by the ratio of the true to the stored distance (about 9-10 for optodes 30 mm apart): with the stored distances (MNE-Python 1.13: optical_density, then beer_lambert_law with ppf 6; 0.01 Hz high-pass) the median per-channel HbO SD is 10 µM in those recordings, against 1.06 µM in the recordings with 30-35 mm. Use the source-detector distance of the release or paper instead. Positions, units and signals are kept as released.
-- Time unit: the SNIRF files of 70 of 98 recordings declare the time unit 'unknown'. Read as seconds, their time axes give a sampling rate of 10 Hz; no evidence supports milliseconds, and the time axes can be read as seconds. Signal data were not changed.
+Funding: UKRI MRC, as given in the Crossref record of the paper.
