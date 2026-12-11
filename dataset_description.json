@@ -21,7 +21,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.17605/osf.io/pxeav",
-      "URL": "https://osf.io/pxeav"
+      "URL": "https://osf.io/pxeav",
+      "Version": "2026-02-03 (OSF project pxeav last modified 2026-02-03; Raw fNIRS data.zip SHA-256 3b9a1c95b1aa16134c5583a501890713e071ee9bad74a03a8315bfc0b2014485)"
     }
   ],
   "HowToAcknowledge": "Please cite the OSF record (doi:10.17605/osf.io/pxeav) and the associated paper (doi:10.1016/j.neuroscience.2025.10.006).",
@@ -31,5 +32,5 @@
   "EthicsApprovals": [
     "The study was approved by the University of Leeds Ethics Committee on 29/10/2021 (PSYC-347)"
   ],
-  "Version": "1.0.20"
+  "Version": "1.0.21"
 }

@@ -1,3 +1,7 @@
+1.0.21 2026-12-11
+  - Pin immutable OSF source Version ("2026-02-03; Raw fNIRS data.zip SHA-256 3b9a1c95b1aa16134c5583a501890713e071ee9bad74a03a8315bfc0b2014485") in SourceDatasets, add 4-file derivatives/neuralreport/ quality-control summary tracked in regular Git via .gitattributes (keeping all 98 SNIRF recording objects 1:1 with archive storage), and note that root task-itbscognitive_events.json holds the event descriptions (no code/ folder is included in the release tree).
+  - Name is "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS".
+
 1.0.20 2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
 
