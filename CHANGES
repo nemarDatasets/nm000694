@@ -1,4 +1,4 @@
-1.0.22 2026-12-11
+1.0.22 2026-12-12
   - Reconcile CHANGES version history with the release files and README: corrected the 1.0.20 entry, which had carried boilerplate enrich_events text referencing events.json and code/events_code_table.json after code/ was omitted in 1.0.19 (commit 09fe2517 only added LongName fields to task-itbscognitive_events.json, where marker codes remain "not documented upstream"), and aligned the 1.0.21 SourceDatasets Version string verbatim with dataset_description.json. No data file changed.
   - Name is "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS".
 
