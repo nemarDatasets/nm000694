@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from healthy young, middle-aged and older adults performing four cognitive tasks (attention, anti-saccade inhibition, Corsi-back working memory and sequence learning) before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. It was collected to examine age and hemispheric differences in cortical plasticity and haemodynamic responses. The data are a BIDS-NIRS (SNIRF) conversion of an OSF release. The release holds 53 participants, whereas the associated paper reports 45 (15 per age group); eight additional young participants have a single (Left) session only.",
-  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II continuous-wave fNIRS system (8 sources, 3 detectors, two wavelengths) with optodes in a neoprene cap over the prefrontal cortex. Each participant attended two sessions one week apart, with iTBS applied to the left or right DLPFC (eight young participants have one session only). fNIRS was recorded during the cognitive tasks before and after stimulation. The SNIRF files have a 10 Hz sampling rate, whereas the paper reports 120 Hz; the conversion did not resample.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from healthy young, middle-aged and older adults performing a battery of four cognitive tasks (attention, anti-saccade inhibition, Corsi-back working memory, sequence learning) before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. The dataset supports investigation of age and hemispheric differences in cortical plasticity and haemodynamic responses to iTBS. It is a BIDS-NIRS (SNIRF) conversion of an OSF release. Note: participants.tsv lists 53 participants (23 young, 15 middle-aged, 15 older), whereas the associated paper reports 45 (15 per group); eight additional young participants have a Left-session recording only. Pre- and post-stimulation segments are not labelled within the recordings.",
+  "methods_description": "Data were recorded with a 12-channel Artinis Oxymon Mk II continuous-wave fNIRS system (8 sources, 3 detectors, wavelengths 761.5 and 847 nm) with optodes in a neoprene cap over the prefrontal cortex at about 30 mm separation. Each participant attended two sessions one week apart, with iTBS applied to the left or right DLPFC, and fNIRS was recorded during cognitive tasks before and after stimulation.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,27 +24,20 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "aging"
     },
     {
       "term": "dorsolateral prefrontal cortex"
     },
     {
-      "term": "cortical plasticity"
+      "term": "Neuronal Plasticity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
     },
     {
-      "term": "hemispheric differences"
-    },
-    {
-      "term": "working memory"
-    },
-    {
-      "term": "attention"
+      "term": "Cognition",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
     }
   ],
   "related_identifiers": [
@@ -72,9 +65,6 @@
   "funding_references": [
     {
       "funder_name": "UKRI MRC"
-    },
-    {
-      "funder_name": "UK Research and Innovation Medical Research Council (UKRI MRC)"
     }
   ],
   "resource_type_general": "Dataset",
@@ -93,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b2584cf746c6c25ad055259f68321079dae1db20943bde0352dee17930d8da68"
+  "source_hash": "7ced5b7efae17e966c51ad01ca6a4ff8832555d5320ace3ecc163b844584aae2"
 }
