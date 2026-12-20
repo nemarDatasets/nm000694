@@ -53,3 +53,10 @@ The OSF record states the licence "CC-By Attribution 4.0 International" (DataCit
 ## Funding
 
 Funding: UKRI MRC, as given in the Crossref record of the paper.
+
+## Directory layout
+
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `task-itbscognitive_events.json`, `README`, `CHANGES`, `LICENSE` (`CC-BY-4.0`)
+- `sub-*/ses-*/nirs/` (and `sub-*/nirs/` where single-session): `98` `.snirf` recordings across the participant directories, each paired with `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, and coordinate/optode sidecars
+- `derivatives/neuralreport/`: 4-file automated quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
+
