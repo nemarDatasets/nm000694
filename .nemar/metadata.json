@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from healthy young, middle-aged and older adults performing four cognitive tasks (attention, anti-saccade inhibition, Corsi-back working memory, and sequence learning) before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. It was designed to examine how age and stimulated hemisphere influence haemodynamic responses and cortical plasticity after iTBS. The data are a BIDS-NIRS (SNIRF) conversion of the OSF project by Melanie Rose Burke, covering 53 participants and 98 recordings at 10 Hz. The associated paper (Miller et al., 2025) reports 45 participants and a 120 Hz recording frequency; the release includes eight additional young participants with a Left session only, and the differences are not explained in the release.",
-  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II system with 8 sources and 3 detectors (24 channels across two wavelengths) mounted in a neoprene cap over the prefrontal cortex. Each participant attended two sessions one week apart, receiving iTBS to the left or right DLPFC. fNIRS was recorded during the cognitive tasks before and after stimulation, not during stimulation.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from healthy young, middle-aged and older adults performing four cognitive tasks (attention, anti-saccade inhibition, Corsi-back working memory and sequence learning) before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. The dataset investigates how age and hemisphere influence haemodynamic responses and cortical plasticity following iTBS. It is a BIDS-NIRS (SNIRF) conversion of an OSF release (Burke) and contains 53 participants and 98 recordings. The associated paper is Miller, Allen, Chowdhury and Burke (2025), Neuroscience. The paper reports 45 participants; eight additional young participants have a Left-session recording only.",
+  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II system with 8 sources and 3 detectors (two wavelengths, 24 channels) mounted over prefrontal cortex in a neoprene cap, with about 30 mm source-detector separation according to the paper. Per the paper, each participant attended two sessions one week apart, with iTBS applied to the left or right DLPFC in each; in this dataset 45 participants have both sessions (ses-Left and ses-Right) and 8 young participants have only a Left session. fNIRS was recorded during the cognitive tasks before and after stimulation. The files hold continuous-wave amplitude data with a 10 Hz sampling rate declared in the sidecars; the paper states 120 Hz, a discrepancy the release does not explain. Optode layout coordinates in the files are flat 2-D and units/distances are inconsistent, so the paper's separation should be used.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,41 +16,38 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
+    },
+    {
       "term": "intermittent theta burst stimulation"
     },
     {
-      "term": "Transcranial Magnetic Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Aging",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "cortical plasticity"
     },
     {
-      "term": "aging"
+      "term": "hemispheric differences"
     },
     {
-      "term": "dorsolateral prefrontal cortex"
+      "term": "Transcranial Magnetic Stimulation",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "Cognition",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
+      "term": "cognitive tasks"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Dorsolateral Prefrontal Cortex"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "Neuronal Plasticity",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
+      "term": "Working Memory"
     }
   ],
   "related_identifiers": [
@@ -99,5 +96,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "42f981b9866d60624fc72676dc9a4fc09d59b05f0a1e35c35e1084f979321ce4"
+  "source_hash": "8e00decc8d151d389e90e660ae322c8afbc7e7a05b31c65ef42ab994fc9d8305"
 }
