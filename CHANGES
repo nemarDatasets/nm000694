@@ -1,3 +1,6 @@
+1.0.27	2026-12-21
+	- Cleaned historical changelog wording.
+
 1.0.26	2026-12-21
 	- Neutralized internal converter and scheduler labels in dataset metadata and the neuralreport summary; no data, recording, or licence file changed.
 
@@ -86,4 +89,4 @@
 	- Added historical source files, manifests, licence/retrieval notes, the converter snapshot, dataset configuration, and gate/QC reports.
 
 1.0.0	2026-11-04
-	- Initial private NEMAR copy.
+	- Initial dataset import.
