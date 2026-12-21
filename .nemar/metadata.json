@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of healthy young, middle-aged and older adults performing four cognitive tasks (attention, anti-saccade inhibition, Corsi-back working memory, sequence learning) before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. The dataset investigates age and hemispheric differences in cortical plasticity and hemodynamic responses. It is a BIDS-NIRS (SNIRF) conversion of an OSF release and contains 98 recordings from 53 participants (23 young, 15 middle-aged, 15 older). The associated paper reports 45 participants (15 per age group); the release contains eight additional young participants with a Left-session recording only, which are kept here. The device is a 12-channel (12 source-detector pairs) Artinis Oxymon Mk II system recorded at two wavelengths, giving 24 channels in each SNIRF file. The paper states a recording frequency of 120 Hz, but the files carry 10 Hz sampling and were not resampled by the conversion.",
-  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II continuous-wave system (8 sources, 3 detectors, wavelengths 761.5 and 847 nm) with optodes mounted over the prefrontal cortex in a neoprene cap. Each participant attended two sessions one week apart, with iTBS applied to the left or right DLPFC. fNIRS was recorded during cognitive tasks before and after stimulation, not during stimulation.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from healthy young, middle-aged and older adults performing four cognitive tasks (attention, anti-saccade inhibition, Corsi-back working memory and sequence learning) before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. The dataset examines how age and stimulated hemisphere influence haemodynamic responses to iTBS-induced cortical plasticity. It is a BIDS-NIRS (SNIRF) conversion of an OSF release, covering 53 participants and 98 recordings. The OSF record lists Melanie Rose Burke as its only creator; the associated paper (Miller, Allen, Chowdhury, Burke) is cited as the describing publication. Differences between the release and the paper (participant count, sampling rate) are documented in the README.",
+  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II continuous-wave fNIRS system with 8 sources and 3 detectors (two wavelengths, 24 channels), mounted in a neoprene cap over the prefrontal cortex. Each participant attended sessions one week apart, with iTBS applied to the left or right DLPFC. fNIRS was recorded during the cognitive tasks before and after stimulation, not during the stimulation itself.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,16 +19,21 @@
       "term": "intermittent theta burst stimulation"
     },
     {
-      "term": "dorsolateral prefrontal cortex"
-    },
-    {
       "term": "cortical plasticity"
     },
     {
       "term": "aging"
     },
     {
+      "term": "dorsolateral prefrontal cortex"
+    },
+    {
       "term": "hemispheric differences"
+    },
+    {
+      "term": "Cognition",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
     },
     {
       "term": "Transcranial Magnetic Stimulation",
@@ -37,23 +42,13 @@
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "attention"
-    },
-    {
-      "term": "working memory"
-    },
-    {
-      "term": "inhibition"
-    },
-    {
-      "term": "sequence learning"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     }
   ],
   "related_identifiers": [
@@ -83,7 +78,7 @@
       "funder_name": "UKRI MRC"
     },
     {
-      "funder_name": "Medical Research Council"
+      "funder_name": "UK Research and Innovation - Medical Research Council"
     }
   ],
   "resource_type_general": "Dataset",
@@ -102,5 +97,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f439bef8db05d73c987e76e24f7d76c0651f8074f8416bbf9371886d36091bb9"
+  "source_hash": "66c5290afcd57f0dd553b5ff4b61e68d7bf8ede5c7efa9a445f23f582c5b8923"
 }
