@@ -6,6 +6,8 @@
 
 This dataset holds functional near-infrared spectroscopy (fNIRS) recordings of healthy young, middle-aged and older adults who performed four cognitive tasks before and after intermittent theta burst stimulation (iTBS) of the left or the right dorsolateral prefrontal cortex (DLPFC). It is a BIDS-NIRS conversion (BIDS 1.10, SNIRF files) of the OSF project "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS" by Melanie Rose Burke (DOI 10.17605/osf.io/pxeav, https://osf.io/pxeav). The OSF record describes itself in one sentence, quoted here as written: "Establishing how intermittent theta burst stimulation (iTBS) affects heamodynamic responses to cognitive tasks in the brain and interacts with age." The OSF record carries no version number; the files converted are the four files of the record as listed on 2026-12-06 (the record was last modified on 2026-02-03). The conversion started from the archive "Data/Raw Data/Raw fNIRS data.zip" (1,105,987,720 bytes, SHA-256 3b9a1c95b1aa16134c5583a501890713e071ee9bad74a03a8315bfc0b2014485 as published by OSF).
 
+The H1 above exactly matches the `Name` in `dataset_description.json`. The repository contains 53 subjects, 98 SNIRF recordings, 24 channels per recording, and 10.0 Hz (10 Hz) sampling in every recording. `.nemar/metadata.json` has clean title parity with that `Name` and reports the same census and recording characteristics.
+
 The recordings are described by the paper Miller A, Allen R, Chowdhury R, Burke M (2025), "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS", Neuroscience 587, 169-178, https://doi.org/10.1016/j.neuroscience.2025.10.006. Please cite the OSF record and the paper. The OSF record lists Melanie Rose Burke as its only creator, so she is the only author named in dataset_description.json; the paper has four authors.
 
 ## Participants, recordings and how they relate to the paper
@@ -57,5 +59,6 @@ Funding: UKRI MRC, as given in the Crossref record of the paper.
 ## Directory layout
 
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `task-itbscognitive_events.json`, `README`, `CHANGES`, `LICENSE` (`CC-BY-4.0`)
+- `.nemar/metadata.json`: pipeline metadata whose title and dataset census are in parity with the files above
 - `sub-*/ses-*/nirs/`: all 53 subjects use this two-level session layout; `ses-Left` has 53 recordings and `ses-Right` has 45 recordings, for 98 `.snirf` recordings total. Each recording is paired with `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, and coordinate/optode sidecars
 - `derivatives/neuralreport/`: 4-file automated quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).

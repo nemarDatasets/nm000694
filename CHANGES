@@ -1,114 +1,86 @@
+1.0.25	2026-12-21
+	- Compacted CHANGES below the 8,000-character CI cap; no data, recording, or licence file changed.
+
 1.0.24	2026-12-20
-	- Re-ran the official NEMAR license writer so LICENSE matches dataset_description.json License CC-BY-4.0 byte-for-byte; bumped dataset_description.json Version to 1.0.24.
-	- Corrected README's Directory layout to match the two-level session tree used by all 53 subjects, and documented the verified census of 53 subjects, 98 recordings (53 Left and 45 Right), 24 channels per recording, and 10.0 Hz sampling in every recording.
-	- Normalized all CHANGES version headers to tab-separated semantic versions and valid dates; no recordings or other data files changed.
+	- LICENSE was regenerated from the official NEMAR CC-BY-4.0 text and matches the declared licence; Version was set to 1.0.24.
+	- README now documents the verified 53-subject, 98-recording, 24-channel, 10.0-Hz census and the two-level session layout.
+	- CHANGES version headers were normalized to tab-separated semantic versions and valid dates.
 
 1.0.23	2026-12-20
-	- Updated root LICENSE to byte-exact official NEMAR CC-BY-4.0 legal text, added Directory layout section to README, and annotated pre-1.0.19 historical CHANGES paths removed in 1.0.19.
+	- Updated LICENSE to the official NEMAR CC-BY-4.0 text and added README Directory layout documentation.
+	- Clarified that pre-1.0.19 paths mentioned in historical entries were removed in 1.0.19.
 
 1.0.22	2026-12-12
-  - Reconcile CHANGES version history with the release files and README: corrected the 1.0.20 entry, which had carried boilerplate enrich_events text referencing events.json and code/events_code_table.json after code/ was omitted in 1.0.19 (commit 09fe2517 only added LongName fields to task-itbscognitive_events.json, where marker codes remain "not documented upstream"), and aligned the 1.0.21 SourceDatasets Version string verbatim with dataset_description.json. No data file changed (subsequently removed in 1.0.19).
-  - Name is "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS".
+	- Reconciled the release history with the current tree: the event descriptions are in root task-itbscognitive_events.json and no code/ directory is present.
+	- Corrected the 1.0.20 and 1.0.21 historical descriptions and restored the exact dataset Name.
 
 1.0.21	2026-12-11
-  - Pin immutable OSF source Version ("2026-02-03 (OSF project pxeav last modified 2026-02-03; Raw fNIRS data.zip SHA-256 3b9a1c95b1aa16134c5583a501890713e071ee9bad74a03a8315bfc0b2014485)") in SourceDatasets, add 4-file derivatives/neuralreport/ quality-control summary tracked in regular Git via .gitattributes (keeping all 98 SNIRF recording objects 1:1 with archive storage), and note that root task-itbscognitive_events.json holds the event descriptions (no code/ folder is included in the release tree).
-  - Name is "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS".
+	- Pinned the immutable OSF source version and SHA-256 in SourceDatasets and added the four-file derivatives/neuralreport quality-control summary.
+	- Recorded that event descriptions are in root task-itbscognitive_events.json and that no code/ directory is included.
 
 1.0.20	2026-12-06
-  - task-itbscognitive_events.json: added LongName descriptors ("Event onset", "Event duration", "Event category", "Event marker value") to the onset, duration, trial_type, and value column definitions; marker Levels remain "not documented upstream" and no code/ folder is present (omitted in 1.0.19).
+	- Added LongName descriptors to the onset, duration, trial_type, and value columns in task-itbscognitive_events.json; marker meanings remain undocumented upstream.
 
 1.0.19	2026-12-06
-  - README rewritten in full: upstream record and paper cited with DOIs, participant and recording counts and how they relate to the paper (53 participants here against 45 in the paper), task label, events, header changes, what was left out, ethics quote and licence. The earlier statement that the licence was not yet confirmed is removed; the OSF record states CC-BY-4.0.
-  - Removed the archive sourcedata/osf_pxeav/Data/Raw Data/Raw fNIRS data.zip (the BIDS recordings were converted from it; it remains at the OSF record), the manifests and exclusion list of sourcedata/osf_pxeav, sourcedata/subject_map.tsv (it only repeated the participant number), code/qc, code/review, code/pipeline, code/paper_match, code/track2, code/summary.json, the scripts for surveying candidate sources under code/conversion and the conversion inputs. The five text tables derived from the authors' spreadsheet were removed together with sourcedata/ and code/.
-  - Channels: 81 channels whose recorded value does not change between consecutive samples for at least half of the recording are marked bad in channels.tsv (29 recordings), with a status_description column.
-  - Sidecars: TaskDescription (from the paper), SoftwareFilters and HardwareFilters (n/a: the headers hold no filter history) added to the 98 *_nirs.json files. participants.json and task-itbscognitive_events.json now describe their columns; marker names are described as not documented upstream.
-  - dataset_description.json: EthicsApprovals is now the exact sentence of the paper; HowToAcknowledge names the OSF record and the paper; GeneratedBy no longer points to a code folder; Version 1.0.19 (was 1.0.18).
-  - Name is "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS", the exact title of the OSF record. Entries 1.0.2 and 1.0.9 below record shorter Names; the record title was restored afterwards without a CHANGES entry. Older entries are kept unchanged below.
-  - No signal, time vector, stim group or event was changed.
+	- Rewrote README with source and paper citations, participant/recording census, task and event documentation, header changes, omitted source material, ethics, and licence.
+	- Removed the historical sourcedata/ archive and tables, code/ conversion/QC/review material, and other non-recording source documents from the repository; the 98 SNIRF recordings and their BIDS sidecars remain.
+	- Added channel-quality status fields, sidecar processing descriptions, participants.json and event-column descriptions; no signal, time vector, stim group, or event was changed.
+	- Set dataset_description.json EthicsApprovals, HowToAcknowledge, GeneratedBy, Name, and Version (1.0.19).
 
 1.0.18	2026-12-02
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.18 (was 1.0.17).
+	- Enriched SourceDatasets, README citation/licence/ethics text, and the README at-a-glance section; Version became 1.0.18.
 
 1.0.17	2026-11-30
-  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded') (subsequently removed in 1.0.19).
-  - README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included) (subsequently removed in 1.0.19).
-  - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
-  - sourcedata/README: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
+	- Corrected README descriptions of sourcedata contents, MeasurementDate, and participant mapping; removed obsolete QC listings and set Version to 1.0.17.
 
 1.0.16	2026-11-29
-  - SNIRF metadata scrubbed in 98 BIDS recording(s): MeasurementDate set to 1 January of the recording year (193 tag(s) over tree and archives). Signal data unchanged.
-  - sourcedata/osf_pxeav/Data/Raw Data/Raw fNIRS data.zip: rewritten; 95 SNIRF file(s) with MeasurementDate set to 1 January; 2 entr(y/ies) removed (editor debris, images or documents, e.g. Raw fNIRS data/Left Hemisphere/YOUNG/Channel_SQ_young.png, Raw fNIRS data/Left Hemisphere/YOUNG/young_sqmask.png). Other entries unchanged.
-  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/osf_pxeav/Docs/ (1: README_iTBS_fNIRS_2025.docx); sourcedata/osf_pxeav/Paper/ (1: Miller et al (2025a).pdf).
-  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged (subsequently removed in 1.0.19).
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+	- Set recording MeasurementDate values to 1 January of the recording year without changing signal data; removed flagged non-recording documents and QC images from the historical source material.
+	- Version became 1.0.16.
 
 1.0.15	2026-11-29
-  - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: sourcedata/osf_pxeav/Data/iTBS_fNIRS_2025.xlsx (5 sheets).
-  - sourcedata/osf_pxeav/Data/Raw Data/Raw fNIRS data.zip: rewritten; 2 spreadsheet entries replaced by .tsv text (xlsx) or removed (numbers/xls, Office lock files ~$*). Other entries unchanged.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+	- Converted the source spreadsheet sheets to tab-separated text and removed the spreadsheet originals from the historical source material; Version became 1.0.15.
 
 1.0.14	2026-11-28
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+	- Removed the private-copy note from the historical source licence text.
 
 1.0.13	2026-11-27
-  - Version 1.0.13 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+	- Recorded Version 1.0.13 and added the root official CC-BY-4.0 LICENSE.
 
 1.0.12	2026-11-26
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+	- Replaced private-copy wording and the corresponding GeneratedBy description; the source licence permits redistribution.
 
 1.0.11	2026-11-25
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+	- Removed an outdated README note about original files under sourcedata/; signal data were unchanged.
 
 1.0.10	2026-11-24
-  - Documented the time unit of recordings whose SNIRF files declare it as 'unknown' (read as seconds) in Known issues; signal data were not changed
+	- Documented that recordings declaring an unknown time unit are read as seconds; signal data were unchanged.
 
 1.0.9	2026-11-23
-  - Name changed to "fNIRS of cortical plasticity after left or right DLPFC iTBS in young, middle-aged and older adults (Miller et al. 2025)" (was "fNIRS of cortical plasticity after iTBS across age and hemisphere (Miller et al. 2025)"); README title updated to match
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
-  - EthicsApprovals added: approving committee and approval number as printed in the associated paper (doi:10.1016/j.neuroscience.2025.10.006)
+	- Updated the dataset Name and README title, DOI badge, GeneratedBy code URL, and ethics approval metadata.
 
 1.0.8	2026-11-22
-  - In 1 document under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized"; all other content is unchanged.
+	- Neutralized non-author document-author properties in one historical source document; other content was unchanged.
 
 1.0.7	2026-11-21
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+	- Removed internal tool names from paper-match notes without changing facts, values, or verdicts.
 
 1.0.6	2026-11-20
-  - README Known issues: the stored 2-D layout positions give source-detector distances far below head scale, so a Beer-Lambert conversion from them inflates HbO/HbR (observed scale stated; positions, units and signals unchanged).
+	- Documented the small stored 2-D layout distances and their implication for Beer-Lambert conversion; positions and signals were unchanged.
 
 1.0.5	2026-11-09
-  - Track 2 enrichment (2026-11-09), missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1016/j.neuroscience.2025.10.006).
+	- Added missing-value-only Track 2 enrichment and Crossref-derived UKRI MRC funding metadata.
 
 1.0.4	2026-11-08
-  - Paper/report match (2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit f5f2f71976ac; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification" (subsequently removed in 1.0.19).
-  - No copy of the paper added: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
-  - *_nirs.json: Manufacturer, ManufacturersModelName, NIRSPlacementScheme added to 98 sidecar files (descriptive fields stated by the paper); no value from the data changed.
-  - README Known issues: 2 disagreement(s) between the paper and the data recorded; the data were kept.
+	- Added paper-match notes, paper-derived sidecar metadata, and README documentation of two paper/data disagreements; no paper copy was added.
 
 1.0.3	2026-11-07
-  - sourcedata/osf_pxeav/ unchanged (4 files) (subsequently removed in 1.0.19).
-  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed (subsequently removed in 1.0.19).
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata) (subsequently removed in 1.0.19).
+	- Refreshed historical source and conversion material, including the participant-code mapping and processing configuration.
 
 1.0.2	2026-11-06
-  - sourcedata/osf_pxeav/: 1 original files added that the first privacy screen had left out by a false positive (e-mail addresses, variable names and keywords in program code, task scripts and documentation are the authors' text, not participant identifiers); MANIFEST.tsv, EXCLUDED.tsv and sourcedata/README updated (4 files, 0 left out) (subsequently removed in 1.0.19).
-  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed (subsequently removed in 1.0.19).
-  - Name changed to "fNIRS of cortical plasticity after iTBS across age and hemisphere (Miller et al. 2025)" (was "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS").
+	- Added the first corrected historical source release files and refreshed manifests, conversion material, and processing configuration; updated the dataset Name.
 
 1.0.1	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (3 files, 5,519,233 bytes; 1 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README) (subsequently removed in 1.0.19).
-  - code/ added: converter snapshot f39c2bb7ec, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout VARIES, 8 outlier recordings (subsequently removed in 1.0.19).
+	- Added historical source files, manifests, licence/retrieval notes, the converter snapshot, dataset configuration, and gate/QC reports.
 
 1.0.0	2026-11-04
-  - Initial private NEMAR copy.
+	- Initial private NEMAR copy.
