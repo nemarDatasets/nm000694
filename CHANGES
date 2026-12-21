@@ -1,3 +1,6 @@
+1.0.26	2026-12-21
+	- Neutralized internal converter and scheduler labels in dataset metadata and the neuralreport summary; no data, recording, or licence file changed.
+
 1.0.25	2026-12-21
 	- Compacted CHANGES below the 8,000-character CI cap; no data, recording, or licence file changed.
 
