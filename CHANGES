@@ -1,3 +1,6 @@
+1.0.30	2026-12-26
+	- Updated README Conversion section to match the fixed 1985-01-01 / 00:00:00 placeholders and reconciled total bad channel count (95/2352).
+
 1.0.29	2026-12-26
 	- Rebuilt all 98 SNIRF files from scratch in HDF5 write mode with fixed placeholder MeasurementDate=1985-01-01 and MeasurementTime=00:00:00 (0 residual raw-byte dates; no original year or time retained).
 	- Marked 5 constant-zero and 14 partial-flat channels bad with status_description across *_channels.tsv.
