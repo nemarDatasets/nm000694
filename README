@@ -62,3 +62,7 @@ Funding: UKRI MRC, as given in the Crossref record of the paper.
 - `.nemar/metadata.json`: pipeline metadata whose title and dataset census are in parity with the files above
 - `sub-*/ses-*/nirs/`: all 53 subjects use this two-level session layout; `ses-Left` has 53 recordings and `ses-Right` has 45 recordings, for 98 `.snirf` recordings total. Each recording is paired with `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, and coordinate/optode sidecars
 - `derivatives/neuralreport/`: 4-file automated quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
+
+## De-identification
+
+All 98 SNIRF files were rewritten from scratch in HDF5 write mode using fixed placeholder values (`MeasurementDate=1985-01-01`, `MeasurementTime=00:00:00`); no original recording year, month, day, or time of day is retained (0 residual raw-byte dates). Five constant-zero and 14 partial-flat channels are marked `bad` with `status_description` in `*_channels.tsv`.

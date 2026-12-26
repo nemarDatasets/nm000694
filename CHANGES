@@ -1,3 +1,8 @@
+1.0.29	2026-12-26
+	- Rebuilt all 98 SNIRF files from scratch in HDF5 write mode with fixed placeholder MeasurementDate=1985-01-01 and MeasurementTime=00:00:00 (0 residual raw-byte dates; no original year or time retained).
+	- Marked 5 constant-zero and 14 partial-flat channels bad with status_description across *_channels.tsv.
+	- Regenerated regular-Git derivatives/neuralreport/report.html (qc_passed=True, 53 subjects, 98/98 recordings).
+
 1.0.28	2026-12-21
 	- Cleaned historical changelog wording.
 
