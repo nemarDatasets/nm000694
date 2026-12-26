@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from healthy young, middle-aged and older adults who performed four cognitive tasks (attention, anti-saccade inhibition, Corsi-back working memory, sequence learning) before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. The dataset investigates age and hemispheric differences in cortical plasticity and haemodynamic responses to iTBS. It is a BIDS-NIRS (SNIRF) conversion of an OSF release and contains 53 participants and 98 recordings. The associated paper (Miller, Allen, Chowdhury, Burke) reports 45 adults; eight additional young participants in the release have only a Left-session recording and are not described in the paper.",
-  "methods_description": "Data were recorded with a 12-channel Artinis Oxymon Mk II fNIRS system (8 sources, 3 detectors, 12 source-detector pairs, two wavelengths of 761.5 and 847 nm, 24 channels per file) mounted in a neoprene cap over the left, medial and right prefrontal cortex, with about 30 mm source-detector separation according to the paper. Each participant attended two sessions one week apart, with iTBS to the left or right DLPFC. fNIRS was recorded during the cognitive tasks before and after stimulation, not during stimulation. Note that the paper reports a 120 Hz recording frequency, whereas all SNIRF files here are sampled at 10 Hz. The release does not explain how the 10 Hz files were obtained, and the conversion did not resample. The probe layout stored in the SNIRF files is a flat 2-D layout with inconsistent length units (mm or cm), and the source-detector distances computed from it (3-3.5 mm, 30 mm or 35 mm) are unreliable. The distance reported in the paper (about 30 mm) should be used for Beer-Lambert conversion.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from healthy young, middle-aged and older adults performing four cognitive tasks (attention, anti-saccade inhibition, Corsi-back working memory, sequence learning) before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. The dataset supports investigation of how iTBS-induced haemodynamic changes depend on age and stimulated hemisphere. It is a BIDS-NIRS (SNIRF) conversion of an OSF project release comprising 53 participants and 98 recordings.",
+  "methods_description": "Data were recorded with a 12-channel Artinis Oxymon Mk II system (8 sources, 3 detectors, two wavelengths, 24 channels) with optodes over the prefrontal cortex in a neoprene cap. Participants attended two sessions one week apart, receiving iTBS to the left or right DLPFC, and performed a cognitive task battery with fNIRS recorded during tasks before and after stimulation. Files are SNIRF continuous-wave amplitude data at 10 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,38 +19,21 @@
       "term": "intermittent theta burst stimulation"
     },
     {
-      "term": "Transcranial Magnetic Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+      "term": "dorsolateral prefrontal cortex"
     },
     {
       "term": "aging"
     },
     {
-      "term": "dorsolateral prefrontal cortex"
-    },
-    {
-      "term": "Neuronal Plasticity",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
+      "term": "cortical plasticity"
     },
     {
       "term": "hemispheric differences"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "working memory"
-    },
-    {
-      "term": "attention"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "older adults"
+      "term": "Transcranial Magnetic Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
     }
   ],
   "related_identifiers": [
@@ -78,9 +61,6 @@
   "funding_references": [
     {
       "funder_name": "UKRI MRC"
-    },
-    {
-      "funder_name": "Medical Research Council"
     }
   ],
   "resource_type_general": "Dataset",
@@ -89,7 +69,7 @@
     "nirs"
   ],
   "sizes": [
-    "4.18 GB (204 files)"
+    "5.22 GB (302 files)"
   ],
   "formats": [
     ".html",
@@ -99,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8a15765f2eb4b6bf616777e213f4d717b6a923356c2208cb97f1bffbdedfbb60"
+  "source_hash": "94e00c515b2db5d2e0abc28e14e835ba4806eb03c42f25dfa648b90c070b17e2"
 }
