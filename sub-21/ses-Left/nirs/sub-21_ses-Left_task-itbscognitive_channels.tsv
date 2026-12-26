@@ -20,6 +20,6 @@ S3_D2 847	NIRSCWAMPLITUDE	S3	D2	847.0	n/a	good	n/a
 S6_D2 847	NIRSCWAMPLITUDE	S6	D2	847.0	n/a	good	n/a
 S7_D2 847	NIRSCWAMPLITUDE	S7	D2	847.0	n/a	good	n/a
 S3_D3 847	NIRSCWAMPLITUDE	S3	D3	847.0	n/a	good	n/a
-S4_D3 847	NIRSCWAMPLITUDE	S4	D3	847.0	n/a	good	n/a
+S4_D3 847	NIRSCWAMPLITUDE	S4	D3	847.0	n/a	bad	partial flatline (>25% consecutive identical samples)
 S7_D3 847	NIRSCWAMPLITUDE	S7	D3	847.0	n/a	good	n/a
 S8_D3 847	NIRSCWAMPLITUDE	S8	D3	847.0	n/a	bad	flat: the recorded value is unchanged between consecutive samples for at least half of the recording (stuck or saturated channel)

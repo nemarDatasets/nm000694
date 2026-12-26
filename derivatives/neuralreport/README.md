@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `Exploring age and hemisphe
 - **Total Recording Duration**: 93.6633 hours
 - **Sampling Frequencies (Hz)**: 10.0
 - **Channel Counts**: {'min': 24, 'max': 24, 'median': 24.0, 'unique': [24]}
-- **Bad Channel Fraction**: 0.0344
+- **Bad Channel Fraction**: 0.0374
