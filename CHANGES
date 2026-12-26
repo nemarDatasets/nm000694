@@ -1,3 +1,6 @@
+1.0.31	2026-12-26
+	- Clarified README bad-channel arithmetic: 81 initial + 14 non-overlapping additional = 95 unique bad channels of 2352 total.
+
 1.0.30	2026-12-26
 	- Updated README Conversion section to match the fixed 1985-01-01 / 00:00:00 placeholders and reconciled total bad channel count (95/2352).
 
