@@ -2,10 +2,10 @@ name	type	source	detector	wavelength_nominal	units	status	status_description
 S1_D1 847	NIRSCWAMPLITUDE	S1	D1	847.0	n/a	good	n/a
 S2_D1 847	NIRSCWAMPLITUDE	S2	D1	847.0	n/a	good	n/a
 S5_D1 847	NIRSCWAMPLITUDE	S5	D1	847.0	n/a	good	n/a
-S6_D1 847	NIRSCWAMPLITUDE	S6	D1	847.0	n/a	good	n/a
+S6_D1 847	NIRSCWAMPLITUDE	S6	D1	847.0	n/a	bad	almost no light for at least half of the recording, no heartbeat
 S2_D2 847	NIRSCWAMPLITUDE	S2	D2	847.0	n/a	good	n/a
 S3_D2 847	NIRSCWAMPLITUDE	S3	D2	847.0	n/a	good	n/a
-S6_D2 847	NIRSCWAMPLITUDE	S6	D2	847.0	n/a	good	n/a
+S6_D2 847	NIRSCWAMPLITUDE	S6	D2	847.0	n/a	bad	almost no light for at least half of the recording, no heartbeat
 S7_D2 847	NIRSCWAMPLITUDE	S7	D2	847.0	n/a	good	n/a
 S3_D3 847	NIRSCWAMPLITUDE	S3	D3	847.0	n/a	good	n/a
 S4_D3 847	NIRSCWAMPLITUDE	S4	D3	847.0	n/a	good	n/a
@@ -14,10 +14,10 @@ S8_D3 847	NIRSCWAMPLITUDE	S8	D3	847.0	n/a	good	n/a
 S1_D1 761	NIRSCWAMPLITUDE	S1	D1	761.5	n/a	good	n/a
 S2_D1 761	NIRSCWAMPLITUDE	S2	D1	761.5	n/a	good	n/a
 S5_D1 761	NIRSCWAMPLITUDE	S5	D1	761.5	n/a	good	n/a
-S6_D1 761	NIRSCWAMPLITUDE	S6	D1	761.5	n/a	good	n/a
+S6_D1 761	NIRSCWAMPLITUDE	S6	D1	761.5	n/a	bad	almost no light for at least half of the recording, no heartbeat
 S2_D2 761	NIRSCWAMPLITUDE	S2	D2	761.5	n/a	good	n/a
 S3_D2 761	NIRSCWAMPLITUDE	S3	D2	761.5	n/a	good	n/a
-S6_D2 761	NIRSCWAMPLITUDE	S6	D2	761.5	n/a	good	n/a
+S6_D2 761	NIRSCWAMPLITUDE	S6	D2	761.5	n/a	bad	almost no light for at least half of the recording, no heartbeat
 S7_D2 761	NIRSCWAMPLITUDE	S7	D2	761.5	n/a	good	n/a
 S3_D3 761	NIRSCWAMPLITUDE	S3	D3	761.5	n/a	good	n/a
 S4_D3 761	NIRSCWAMPLITUDE	S4	D3	761.5	n/a	good	n/a

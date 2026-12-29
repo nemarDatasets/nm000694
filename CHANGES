@@ -1,5 +1,6 @@
 1.0.31	2026-12-26
-	- README: bad-channel count explained: 81 initial + 14 additional = 95 of 2352.
+	- Marked 8 channels with almost no light bad (sub-62 ses-Right, sub-68 ses-Left): 103 of 2352 in all (2026-12-29). No recording changed.
+	- README: bad-channel count explained.
 	- README and participants.json: wording on the participant label; this history shortened (2026-12-28).
 
 1.0.30	2026-12-26
