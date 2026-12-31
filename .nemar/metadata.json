@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Exploring age and hemispheric differences in cortical plasticity after iTBS using fNIRS",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from healthy young, middle-aged and older adults who performed four cognitive tasks (attention, anti-saccade inhibition, Corsi-back working memory and sequence learning) before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. It was designed to examine how age and hemisphere affect haemodynamic responses and cortical plasticity after iTBS. The data are a BIDS-NIRS (SNIRF) conversion of an OSF release, covering 53 participants and 98 recordings.",
-  "methods_description": "Recordings used a 12-channel Artinis Oxymon Mk II continuous-wave fNIRS system (8 sources, 3 detectors, two wavelengths, 24 channels per file) with optodes in a neoprene cap over the prefrontal cortex at about 30 mm source-detector separation. Each participant attended two sessions one week apart, with iTBS applied to the left or right DLPFC, and fNIRS was recorded during cognitive tasks before and after stimulation.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from healthy young, middle-aged and older adults performing four cognitive tasks (attention, anti-saccade inhibition, Corsi-back working memory, sequence learning) before and after intermittent theta burst stimulation (iTBS) of the left or right dorsolateral prefrontal cortex. The dataset investigates how age and stimulated hemisphere influence haemodynamic responses and cortical plasticity after iTBS. It is a BIDS-NIRS (SNIRF) conversion of an OSF release, comprising 53 participants and 98 recordings. Note that the associated paper reports 45 participants (15 per age group); the release additionally contains eight young participants with a left-hemisphere session only. The files are sampled at 10 Hz, whereas the paper states a recording frequency of 120 Hz; the release does not explain this difference.",
+  "methods_description": "fNIRS was recorded with a 12-channel Artinis Oxymon Mk II system (8 sources, 3 detectors, two wavelengths) mounted over prefrontal cortex. Participants attended two sessions one week apart, with iTBS applied to the left or right DLPFC, and performed the cognitive tasks before and after stimulation. Files are stored as SNIRF continuous-wave amplitude data.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,30 +16,31 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "intermittent theta burst stimulation"
     },
     {
-      "term": "Transcranial Magnetic Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+      "term": "transcranial magnetic stimulation"
     },
     {
-      "term": "Aging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+      "term": "cortical plasticity"
+    },
+    {
+      "term": "aging"
     },
     {
       "term": "dorsolateral prefrontal cortex"
     },
     {
-      "term": "Neuronal Plasticity",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
+      "term": "hemispheric differences"
     },
     {
-      "term": "Cognition",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
+      "term": "working memory"
+    },
+    {
+      "term": "cognition"
     }
   ],
   "related_identifiers": [
@@ -67,6 +68,9 @@
   "funding_references": [
     {
       "funder_name": "UKRI MRC"
+    },
+    {
+      "funder_name": "Medical Research Council"
     }
   ],
   "resource_type_general": "Dataset",
@@ -85,5 +89,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "35328f3ba862c297786de7146255d6e3cd0c4fcbe683e7b8cc495ded53af4de7"
+  "source_hash": "be788a49abd2d5ff3e0c03a91219aaac97ba8edb8f969709784196e839c31002"
 }
